@@ -1,27 +1,35 @@
-# Belajar ML — Studi Kasus
+# Koleksi Belajar ML
 
-Koleksi studi kasus machine learning, dikerjakan bertahap.
-Catatan teori tidak disertakan di repo ini; isinya hanya studi kasus.
+Repo ini berisi kumpulan **studi kasus machine learning** yang dikerjakan
+bertahap — mulai dari klasifikasi dasar, evaluasi dan optimasi model, sampai
+nantinya deep learning.
 
-## ⚠️ Catatan penting: kesalahan yang disengaja
+Setiap studi kasus punya foldernya sendiri: dataset, notebook, dan `README.md`
+yang menjelaskan kasusnya. Catatan teori pribadi tidak disertakan di repo ini.
 
-Folder **`StudiKasus(2)`** sengaja **tidak** diperbaiki walaupun berisi kesalahan.
-Tujuannya sebagai pembanding untuk studi kasus berikutnya.
+## Daftar studi kasus
 
-| Kesalahan | Di mana | Versi benar |
+| # | Studi kasus | Yang dipelajari | Status |
+|---|---|---|---|
+| 1 | [Customer churn](StudiKasus(1)/README.md) | Decision Tree, confusion matrix, metrik, threshold, `max_depth` | ✅ selesai |
+| 2 | [Customer churn — evaluasi & optimasi](StudiKasus(2)/README.md) | Cross-validation, tuning, Random Forest | 🚧 dikerjakan (Misi 1) |
+
+## ⚠️ Kesalahan yang sengaja disimpan
+
+Belajar paling cepat dari membandingkan yang salah dengan yang benar. Karena
+itu sebagian folder sengaja **tidak** diperbaiki walaupun berisi kesalahan —
+disimpan sebagai pembanding untuk studi kasus berikutnya.
+
+| Studi kasus | Kesalahan | Di mana |
 |---|---|---|
-| Imputasi & `churn_clean.csv` dibuat **sebelum** train-test split (data leakage) | `StudiKasus(2)/Notebooks/PreProcessing.ipynb`, `Data/churn_clean.csv` | `StudiKasus(3)` (pakai `Pipeline`) — belum dibuat |
+| 2 | Imputasi dilakukan **sebelum** train-test split (data leakage) | `StudiKasus(2)/Notebooks/PreProcessing.ipynb` |
 
-**Jangan pakai `StudiKasus(2)/Data/churn_clean.csv` untuk modeling.** Skor yang
-dihasilkan akan terlalu bagus tanpa terlihat salah. Modeling yang benar ada di
-`StudiKasus(2)/Notebooks/Modeling.ipynb` (split dulu, lalu imputasi/encoding).
+Detail tiap kesalahan ada di README studi kasusnya. Versi yang benar ditulis
+di studi kasus berikutnya, bukan ditambal di folder yang sama.
 
-## Studi kasus
-
-| Folder | Isi | Status |
-|---|---|---|
-| `StudiKasus(1)/` | Customer churn — Decision Tree, evaluasi dasar | ✅ selesai |
-| `StudiKasus(2)/` | Customer churn — evaluasi & optimasi (CV, tuning, Random Forest) | 🚧 dikerjakan (Misi 1) |
+**Jangan pakai `StudiKasus(2)/Data/churn_clean.csv` untuk modeling** — file itu
+hasil preprocessing yang leaky. Untuk modeling di studi kasus 2, pakai
+`StudiKasus(2)/Notebooks/Modeling.ipynb`.
 
 ## Aturan kerja
 

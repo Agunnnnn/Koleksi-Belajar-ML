@@ -1,13 +1,15 @@
-# Customer Churn Prediction
+# Studi Kasus 1 — Customer Churn Prediction
 
 Studi kasus machine learning untuk memprediksi pelanggan layanan internet yang berpotensi berhenti berlangganan (*churn*).
+
+**Status:** ✅ selesai
 
 > Dataset yang dipakai adalah **data sintetis (800 baris)**, bukan data pelanggan nyata. Pola di dalamnya tidak boleh dianggap sebagai fakta industri.
 
 ## Tujuan
 
 Membangun model klasifikasi untuk memperkirakan pelanggan yang akan churn, supaya tim terkait bisa mempertimbangkan tindakan retensi.
-Transfer Bank
+
 ## Dataset
 
 | Kolom | Arti |
