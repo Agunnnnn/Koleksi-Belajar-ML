@@ -38,7 +38,7 @@ baris** sebelum train-test split, lalu menyimpan hasilnya ke
 `Data/churn_clean.csv`. Artinya statistik dari data test ikut dipakai untuk
 imputasi, sehingga skor model yang memakai file itu akan terlalu optimis.
 
-Folder ini sengaja tidak diperbaiki. Versi yang benar akan ditulis di
-`StudiKasus(3)` memakai `Pipeline`. Untuk modeling di sini, pakai
+Folder ini sengaja tidak diperbaiki. Versi yang benar ada di `StudiKasus(3)`
+memakai `Pipeline`. Untuk modeling di sini, pakai
 `Notebooks/Modeling.ipynb` — notebook itu membaca CSV mentah dan melakukan
 split lebih dulu.

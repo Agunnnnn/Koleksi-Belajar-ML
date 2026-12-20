@@ -13,6 +13,7 @@ yang menjelaskan kasusnya. Catatan teori pribadi tidak disertakan di repo ini.
 |---|---|---|---|
 | 1 | [Customer churn](StudiKasus(1)/README.md) | Decision Tree, confusion matrix, metrik, threshold, `max_depth` | ✅ selesai |
 | 2 | [Customer churn — evaluasi & optimasi](StudiKasus(2)/README.md) | Cross-validation, tuning, Random Forest, threshold | ✅ selesai |
+| 3 | [Keterlambatan pengiriman](StudiKasus(3)/README.md) | EDA, split dulu, `Pipeline` + `ColumnTransformer` dari awal | 🚧 baru mulai |
 
 ## ⚠️ Kesalahan yang sengaja disimpan
 
@@ -26,6 +27,9 @@ disimpan sebagai pembanding untuk studi kasus berikutnya.
 
 Detail tiap kesalahan ada di README studi kasusnya. Versi yang benar ditulis
 di studi kasus berikutnya, bukan ditambal di folder yang sama.
+
+`StudiKasus(3)` adalah versi benar dari pelajaran itu: dataset baru (logistik),
+mulai dari nol, semua preprocessing di dalam `Pipeline`.
 
 **Jangan pakai `StudiKasus(2)/Data/churn_clean.csv` untuk modeling** — file itu
 hasil preprocessing yang leaky. Untuk modeling di studi kasus 2, pakai

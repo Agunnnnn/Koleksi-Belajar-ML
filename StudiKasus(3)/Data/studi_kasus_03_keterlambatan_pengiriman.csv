@@ -1,0 +1,1001 @@
+shipment_id,distance_km,package_weight_kg,shipping_mode,warehouse,weather,processing_days,driver_experience_years,vehicle_type,late_delivery
+SHP0001,99.6,3.62,Reguler,Gudang A,Hujan,3,2.4,Motor,0
+SHP0002,120.8,3.72,Ekonomi,Gudang C,Cerah,2,2.6,Motor,0
+SHP0003,83.2,1.94,Reguler,Gudang B,Cerah,3,1.8,Truk Kecil,0
+SHP0004,55.8,13.69,Ekonomi,Gudang A,Hujan,5,2.9,Truk Kecil,1
+SHP0005,74.0,3.66,Ekonomi,Gudang A,Cerah,3,13.1,Motor,0
+SHP0006,52.2,11.26,Express,Gudang B,Hujan,2,5.5,Truk Besar,0
+SHP0007,103.5,,Reguler,Gudang C,Hujan,2,0.5,Motor,1
+SHP0008,237.7,1.6,Reguler,Gudang B,Cerah,2,12.1,Motor,0
+SHP0009,72.2,2.0,Reguler,Gudang B,Cerah,4,3.3,Motor,0
+SHP0010,66.5,3.85,Reguler,Gudang B,Hujan,4,2.2,Truk Kecil,1
+SHP0011,136.8,2.85,Ekonomi,Gudang B,Cerah,1,13.4,Truk Kecil,1
+SHP0012,125.5,2.83,Reguler,Gudang B,Hujan,4,5.7,Motor,1
+SHP0013,106.5,2.16,Ekonomi,Gudang A,Badai,4,17.3,Motor,1
+SHP0014,54.3,0.64,Express,Gudang A,Hujan,5,6.4,Motor,0
+SHP0015,97.6,2.27,Reguler,Gudang A,Cerah,4,3.0,Truk Kecil,0
+SHP0016,156.3,0.46,Reguler,Gudang C,Hujan,5,3.1,Truk Besar,1
+SHP0017,41.5,3.66,Express,Gudang A,Cerah,3,5.7,Truk Besar,0
+SHP0018,73.9,1.52,Express,Gudang A,Cerah,2,3.3,Truk Besar,0
+SHP0019,28.9,1.53,Reguler,Gudang B,Cerah,2,8.1,Truk Besar,0
+SHP0020,43.0,2.28,Ekonomi,Gudang B,Cerah,4,4.7,Motor,0
+SHP0021,30.1,,Reguler,Gudang C,Badai,5,16.3,Truk Kecil,0
+SHP0022,,0.86,Reguler,Gudang A,,3,3.5,Truk Kecil,0
+SHP0023,43.6,0.67,Reguler,Gudang A,,2,7.0,Truk Kecil,0
+SHP0024,118.7,1.16,Express,,Badai,1,16.6,Truk Besar,1
+SHP0025,110.2,0.53,Reguler,,Cerah,2,9.0,Truk Kecil,0
+SHP0026,88.1,1.25,Reguler,Gudang A,Cerah,1,14.5,Truk Kecil,0
+SHP0027,19.4,9.71,Ekonomi,Gudang B,Cerah,3,13.9,Truk Kecil,0
+SHP0028,70.1,1.17,Reguler,Gudang B,Cerah,1,4.7,Truk Besar,0
+SHP0029,96.4,4.58,Express,Gudang A,Cerah,3,3.8,Truk Kecil,0
+SHP0030,107.1,0.91,Express,Gudang B,Hujan,3,0.4,Truk Kecil,0
+SHP0031,36.8,3.45,Express,Gudang A,Hujan,3,5.4,Truk Besar,0
+SHP0032,72.9,2.1,Reguler,Gudang B,Badai,1,4.9,Truk Besar,1
+SHP0033,52.7,2.59,Express,Gudang C,Cerah,2,6.7,Motor,0
+SHP0034,58.8,4.28,Reguler,Gudang C,Badai,2,15.0,Truk Kecil,1
+SHP0035,198.3,11.08,Reguler,Gudang B,Hujan,3,4.6,Truk Besar,1
+SHP0036,58.9,,Reguler,Gudang C,,2,4.3,Truk Kecil,0
+SHP0037,97.4,3.0,Reguler,Gudang A,Cerah,2,7.7,Truk Besar,0
+SHP0038,176.8,1.25,Reguler,Gudang A,Hujan,1,4.7,Truk Kecil,0
+SHP0039,68.1,4.33,Express,Gudang A,,3,3.7,Truk Besar,0
+SHP0040,,2.23,Express,Gudang B,Cerah,6,2.8,Truk Kecil,0
+SHP0041,106.9,5.29,Reguler,Gudang C,Hujan,5,5.3,Truk Besar,1
+SHP0042,,2.62,Reguler,Gudang A,Cerah,4,6.9,Truk Besar,1
+SHP0043,44.9,10.94,Reguler,Gudang A,Cerah,1,2.3,Truk Kecil,0
+SHP0044,104.5,0.56,Reguler,Gudang B,Cerah,4,3.5,Truk Kecil,0
+SHP0045,240.6,2.14,Express,Gudang A,Badai,4,5.6,Truk Kecil,0
+SHP0046,36.4,5.5,Ekonomi,Gudang C,Cerah,2,2.5,Motor,1
+SHP0047,173.9,2.05,Reguler,Gudang A,Cerah,2,9.4,Motor,0
+SHP0048,107.5,1.44,Ekonomi,Gudang A,Badai,1,9.7,Truk Besar,0
+SHP0049,65.6,2.2,Ekonomi,Gudang A,Cerah,1,4.2,Truk Kecil,0
+SHP0050,365.1,0.9,Reguler,Gudang A,Hujan,4,23.6,Motor,1
+SHP0051,163.3,2.99,Express,Gudang B,Cerah,3,10.2,Truk Kecil,0
+SHP0052,45.6,19.15,Ekonomi,Gudang A,Hujan,1,7.8,Motor,0
+SHP0053,104.4,6.79,Express,Gudang A,Hujan,2,6.9,Truk Besar,0
+SHP0054,144.7,1.12,Reguler,Gudang B,Hujan,3,11.6,Truk Kecil,0
+SHP0055,88.0,1.35,Express,Gudang B,Cerah,2,13.8,Motor,0
+SHP0056,,1.97,Ekonomi,Gudang A,Cerah,3,7.3,Truk Kecil,0
+SHP0057,95.3,6.07,Reguler,Gudang A,Hujan,1,23.2,Truk Besar,0
+SHP0058,153.5,1.41,Reguler,,Badai,1,5.5,Truk Besar,1
+SHP0059,253.4,1.56,Reguler,Gudang A,Cerah,2,3.5,Truk Besar,0
+SHP0060,64.1,5.52,Ekonomi,Gudang A,Cerah,5,2.7,Motor,0
+SHP0061,113.5,5.43,Ekonomi,Gudang A,Cerah,3,3.8,Truk Kecil,1
+SHP0062,73.6,2.02,Reguler,Gudang C,Badai,3,4.6,Truk Besar,1
+SHP0063,108.1,1.11,Express,Gudang A,Cerah,1,4.1,Truk Kecil,0
+SHP0064,46.0,0.79,Express,Gudang B,Cerah,3,3.4,Motor,0
+SHP0065,68.3,1.55,Reguler,Gudang B,Cerah,4,8.1,Truk Kecil,0
+SHP0066,87.6,0.46,Reguler,Gudang A,Badai,2,1.8,Truk Kecil,0
+SHP0067,178.4,4.95,Express,Gudang B,Cerah,2,1.6,Truk Besar,0
+SHP0068,209.4,1.64,Reguler,Gudang A,Hujan,6,5.3,Truk Besar,1
+SHP0069,42.1,3.99,Reguler,Gudang A,Hujan,1,4.1,Truk Besar,0
+SHP0070,59.4,12.12,Ekonomi,Gudang A,Cerah,1,2.6,Truk Kecil,0
+SHP0071,151.5,6.95,Express,Gudang C,Hujan,3,17.5,Truk Besar,0
+SHP0072,27.2,1.08,Reguler,Gudang A,Cerah,2,4.4,Truk Besar,0
+SHP0073,73.6,5.45,Reguler,Gudang A,,3,6.9,Truk Kecil,0
+SHP0074,93.4,6.86,Reguler,Gudang B,Cerah,2,1.7,Truk Kecil,0
+SHP0075,225.2,1.5,Ekonomi,Gudang B,Cerah,1,25.0,Truk Besar,0
+SHP0076,155.7,1.27,Express,Gudang B,Cerah,3,4.1,Truk Besar,0
+SHP0077,80.4,2.49,Ekonomi,Gudang A,Cerah,1,9.9,Truk Kecil,0
+SHP0078,78.3,0.75,Express,,,1,6.3,Truk Besar,0
+SHP0079,84.6,8.82,Express,Gudang B,Hujan,2,8.1,Truk Kecil,0
+SHP0080,267.8,0.4,Reguler,Gudang A,Cerah,5,3.3,Truk Kecil,0
+SHP0081,75.3,1.12,Express,Gudang A,Cerah,1,0.3,Truk Kecil,0
+SHP0082,81.7,2.19,Reguler,Gudang B,Hujan,3,1.3,Motor,1
+SHP0083,125.1,2.27,Reguler,Gudang A,Cerah,3,14.3,Motor,0
+SHP0084,92.0,3.1,Reguler,Gudang C,Cerah,2,7.8,Truk Kecil,0
+SHP0085,87.5,3.38,Express,Gudang A,Cerah,4,8.2,Truk Besar,0
+SHP0086,48.2,2.29,Reguler,Gudang B,Hujan,3,3.4,Motor,0
+SHP0087,98.7,6.75,Reguler,Gudang B,Cerah,4,4.2,Motor,1
+SHP0088,74.6,0.49,Reguler,Gudang B,Badai,4,4.0,Motor,0
+SHP0089,212.3,2.72,Reguler,Gudang B,Hujan,1,1.9,Truk Besar,1
+SHP0090,152.1,1.53,Ekonomi,Gudang A,Cerah,1,8.6,Truk Besar,0
+SHP0091,97.9,3.02,Express,Gudang B,Badai,6,3.0,Truk Kecil,0
+SHP0092,153.6,3.24,Express,Gudang B,Cerah,1,1.0,Truk Besar,0
+SHP0093,79.8,1.31,Reguler,Gudang A,Cerah,6,5.5,Truk Kecil,0
+SHP0094,197.1,1.63,Reguler,Gudang B,Badai,5,4.9,Truk Kecil,1
+SHP0095,99.1,5.12,Reguler,Gudang A,Cerah,4,3.1,Truk Kecil,0
+SHP0096,145.4,3.59,Ekonomi,Gudang A,Cerah,1,6.3,Truk Kecil,0
+SHP0097,43.0,1.58,Reguler,Gudang B,Cerah,1,7.9,Truk Besar,0
+SHP0098,124.6,13.9,Express,Gudang B,Hujan,1,11.0,Truk Besar,0
+SHP0099,33.2,17.24,Reguler,Gudang B,Hujan,4,3.4,Truk Kecil,1
+SHP0100,26.5,0.84,Reguler,Gudang C,Cerah,1,3.0,Truk Kecil,0
+SHP0101,81.6,3.46,Express,Gudang B,Cerah,3,8.5,Truk Besar,0
+SHP0102,55.4,20.23,Reguler,Gudang C,Cerah,4,5.6,Truk Kecil,1
+SHP0103,110.7,5.09,Reguler,Gudang B,Cerah,2,3.9,Truk Kecil,0
+SHP0104,428.0,3.24,Reguler,Gudang A,Cerah,5,9.3,Motor,1
+SHP0105,57.9,2.3,Express,Gudang A,Hujan,3,12.5,Truk Kecil,0
+SHP0106,66.3,1.76,Reguler,Gudang A,Cerah,2,8.5,Truk Kecil,0
+SHP0107,113.7,2.29,Express,Gudang A,Cerah,1,2.3,Truk Besar,0
+SHP0108,137.1,1.75,Reguler,Gudang A,Hujan,4,0.2,Truk Besar,0
+SHP0109,88.7,4.93,Ekonomi,Gudang B,Cerah,6,9.7,Truk Kecil,1
+SHP0110,87.0,1.98,Reguler,Gudang B,Badai,5,4.3,Truk Besar,0
+SHP0111,157.1,1.91,Reguler,Gudang B,Hujan,2,4.9,Truk Kecil,0
+SHP0112,139.5,1.04,Ekonomi,Gudang A,Hujan,3,18.6,Truk Besar,0
+SHP0113,50.8,2.61,Express,Gudang B,Cerah,1,9.5,Motor,0
+SHP0114,94.5,1.33,Express,Gudang A,Hujan,7,6.1,Motor,1
+SHP0115,101.8,2.35,Reguler,Gudang C,Cerah,5,5.4,Truk Besar,0
+SHP0116,50.1,6.26,Ekonomi,Gudang A,Cerah,3,1.1,Truk Besar,1
+SHP0117,117.8,3.64,Reguler,Gudang A,Hujan,1,8.0,Truk Kecil,0
+SHP0118,57.0,4.07,Ekonomi,Gudang B,Cerah,2,4.7,Motor,0
+SHP0119,187.1,3.61,Ekonomi,Gudang A,Cerah,1,6.9,Motor,1
+SHP0120,112.8,2.85,Express,Gudang C,Hujan,3,12.7,Truk Kecil,0
+SHP0121,105.4,2.46,Ekonomi,Gudang B,Cerah,4,2.9,Truk Besar,1
+SHP0122,67.8,2.12,Reguler,Gudang A,Cerah,3,7.6,Motor,0
+SHP0123,,4.99,Express,Gudang A,Badai,2,0.5,Motor,0
+SHP0124,27.2,1.14,Reguler,Gudang A,Cerah,3,0.9,Truk Besar,0
+SHP0125,47.7,7.95,Ekonomi,Gudang B,Cerah,1,7.0,Motor,0
+SHP0126,125.9,2.79,Ekonomi,Gudang A,Badai,4,9.2,Motor,1
+SHP0127,24.9,1.49,Reguler,Gudang A,Cerah,4,3.0,Truk Besar,0
+SHP0128,172.5,1.84,Reguler,Gudang B,Cerah,2,11.1,Truk Besar,0
+SHP0129,32.0,1.58,Express,Gudang A,Badai,2,5.2,Truk Besar,0
+SHP0130,162.7,3.09,Ekonomi,Gudang C,Cerah,2,10.8,Motor,0
+SHP0131,,1.53,Reguler,Gudang B,Badai,2,2.8,Truk Kecil,0
+SHP0132,165.1,6.78,Ekonomi,Gudang B,,2,2.5,Truk Kecil,0
+SHP0133,108.3,1.45,Reguler,Gudang C,,2,11.5,Truk Kecil,0
+SHP0134,36.6,0.44,Ekonomi,Gudang C,Cerah,3,12.5,Truk Besar,0
+SHP0135,224.1,1.51,Ekonomi,Gudang A,Cerah,3,2.4,Motor,1
+SHP0136,253.9,0.55,Reguler,,Hujan,3,13.0,Truk Kecil,0
+SHP0137,95.3,2.63,Reguler,Gudang A,Hujan,1,7.1,Motor,1
+SHP0138,,6.34,Reguler,Gudang A,Cerah,1,2.2,Motor,0
+SHP0139,89.7,,Reguler,Gudang A,Cerah,1,2.7,Truk Besar,0
+SHP0140,52.8,0.93,Express,Gudang A,Cerah,4,5.0,Truk Kecil,0
+SHP0141,203.2,1.48,Ekonomi,Gudang A,Cerah,3,4.5,Truk Kecil,0
+SHP0142,69.9,11.28,Ekonomi,,Cerah,1,9.5,Truk Kecil,0
+SHP0143,96.2,3.51,Reguler,Gudang B,Cerah,2,4.3,Truk Kecil,0
+SHP0144,59.4,2.73,Ekonomi,Gudang A,Hujan,2,1.1,Truk Besar,0
+SHP0145,66.2,6.33,Reguler,Gudang A,Cerah,3,9.8,Truk Kecil,0
+SHP0146,43.4,19.34,Ekonomi,Gudang A,Cerah,4,17.3,Motor,0
+SHP0147,225.2,7.67,Ekonomi,Gudang A,Cerah,3,0.9,Truk Kecil,0
+SHP0148,90.0,3.04,Reguler,Gudang B,Cerah,3,10.0,Truk Besar,0
+SHP0149,186.4,3.61,Ekonomi,Gudang A,Cerah,3,1.1,Truk Kecil,0
+SHP0150,100.3,4.45,Express,Gudang B,Badai,5,8.2,Truk Besar,1
+SHP0151,63.3,1.67,Express,Gudang A,Cerah,1,3.9,Motor,0
+SHP0152,80.5,1.17,Ekonomi,Gudang B,Cerah,1,1.8,Truk Kecil,0
+SHP0153,69.1,2.83,Reguler,Gudang C,Hujan,2,5.6,Truk Kecil,1
+SHP0154,100.0,1.27,Reguler,Gudang A,Badai,3,3.0,Truk Kecil,0
+SHP0155,78.0,2.59,Reguler,Gudang B,Hujan,1,14.8,Truk Kecil,0
+SHP0156,81.9,2.94,Ekonomi,Gudang A,Hujan,3,4.6,Truk Kecil,0
+SHP0157,40.6,17.69,Ekonomi,Gudang A,Cerah,2,6.6,Truk Besar,1
+SHP0158,58.9,1.38,Reguler,Gudang A,Cerah,1,5.4,Truk Besar,0
+SHP0159,291.5,2.47,Ekonomi,Gudang C,Cerah,6,9.3,Truk Kecil,1
+SHP0160,64.3,2.38,Reguler,Gudang A,Hujan,1,3.0,Motor,0
+SHP0161,50.1,3.86,Reguler,Gudang B,Hujan,1,17.6,Truk Besar,0
+SHP0162,123.9,6.28,Reguler,Gudang A,Cerah,7,6.2,Motor,0
+SHP0163,248.3,1.84,Express,Gudang C,Hujan,2,6.3,Truk Kecil,0
+SHP0164,38.7,1.41,Reguler,Gudang A,,2,5.6,Truk Besar,0
+SHP0165,86.9,0.73,Reguler,Gudang B,Hujan,3,6.2,Truk Besar,0
+SHP0166,66.0,1.3,Reguler,Gudang B,Cerah,2,4.3,Truk Besar,0
+SHP0167,31.7,4.18,Reguler,Gudang B,Cerah,3,3.8,Motor,0
+SHP0168,160.4,2.82,Ekonomi,Gudang A,Cerah,2,4.2,Truk Besar,0
+SHP0169,98.0,1.21,Reguler,Gudang A,Badai,5,6.6,Motor,1
+SHP0170,104.2,2.02,Reguler,Gudang B,Hujan,3,10.3,Motor,1
+SHP0171,61.0,2.79,Express,Gudang B,Badai,1,6.8,Truk Besar,0
+SHP0172,133.7,4.07,Reguler,Gudang A,Hujan,1,4.7,Truk Besar,0
+SHP0173,70.1,1.69,Reguler,Gudang B,Hujan,1,7.4,Truk Kecil,0
+SHP0174,90.7,2.22,Ekonomi,Gudang B,Cerah,1,9.9,Truk Besar,0
+SHP0175,48.4,0.63,Ekonomi,Gudang B,Hujan,3,7.8,Truk Kecil,0
+SHP0176,45.1,1.08,Ekonomi,Gudang A,Cerah,5,15.3,Motor,1
+SHP0177,237.0,9.92,Reguler,Gudang A,Hujan,7,5.6,Truk Kecil,1
+SHP0178,71.5,0.47,Ekonomi,Gudang A,Cerah,2,5.7,Truk Besar,0
+SHP0179,120.3,2.07,Reguler,Gudang A,Badai,5,3.4,Truk Kecil,1
+SHP0180,97.3,3.24,Reguler,Gudang A,Hujan,1,2.9,Truk Besar,1
+SHP0181,74.7,2.01,Reguler,Gudang C,Cerah,4,6.5,Truk Kecil,0
+SHP0182,71.5,1.42,Ekonomi,Gudang A,Hujan,1,4.2,Motor,1
+SHP0183,149.8,2.59,Ekonomi,Gudang C,,1,8.6,Truk Besar,0
+SHP0184,81.8,2.71,Reguler,Gudang A,Cerah,2,4.6,Motor,0
+SHP0185,90.2,2.55,Reguler,Gudang A,Cerah,1,5.8,Motor,0
+SHP0186,100.9,0.61,Ekonomi,Gudang A,Cerah,1,16.7,Motor,0
+SHP0187,213.7,2.42,Ekonomi,Gudang A,Hujan,1,9.6,Truk Kecil,0
+SHP0188,154.8,1.37,Reguler,Gudang C,Badai,2,10.6,Truk Kecil,0
+SHP0189,127.6,1.75,Reguler,Gudang C,Hujan,3,3.0,Motor,1
+SHP0190,69.0,3.26,Reguler,Gudang C,Cerah,2,2.6,Motor,0
+SHP0191,40.5,4.54,Express,Gudang A,Cerah,1,3.9,Truk Kecil,0
+SHP0192,184.4,5.57,Reguler,Gudang A,Cerah,1,11.6,Motor,0
+SHP0193,186.5,1.83,Reguler,Gudang B,Cerah,4,2.4,Truk Kecil,0
+SHP0194,90.8,5.69,Reguler,Gudang C,Cerah,1,5.8,Motor,0
+SHP0195,141.5,6.95,Reguler,Gudang A,Cerah,3,14.4,Motor,0
+SHP0196,165.3,6.75,Reguler,Gudang C,Cerah,2,4.1,Motor,1
+SHP0197,,8.26,Reguler,Gudang A,Cerah,4,5.5,Truk Besar,0
+SHP0198,181.1,2.42,Ekonomi,Gudang B,Hujan,1,8.3,Truk Besar,1
+SHP0199,74.0,2.36,Reguler,Gudang B,Badai,2,1.3,Truk Besar,0
+SHP0200,266.3,5.26,Express,Gudang C,Cerah,1,12.3,Truk Besar,0
+SHP0201,44.2,0.91,Ekonomi,Gudang C,Hujan,4,4.4,Truk Kecil,1
+SHP0202,174.2,3.21,Reguler,Gudang A,Hujan,4,4.4,Truk Kecil,1
+SHP0203,,1.78,Express,Gudang B,Hujan,2,1.0,Truk Kecil,0
+SHP0204,175.5,2.02,Reguler,Gudang A,Hujan,3,2.9,Truk Kecil,1
+SHP0205,337.4,0.67,Express,Gudang A,Cerah,3,0.3,Truk Besar,0
+SHP0206,261.1,1.33,Express,Gudang A,Hujan,1,11.8,Truk Kecil,0
+SHP0207,47.3,2.67,Express,Gudang A,Cerah,2,13.0,Truk Besar,0
+SHP0208,33.2,5.53,Reguler,Gudang A,Cerah,3,2.8,Truk Besar,0
+SHP0209,169.2,6.0,Ekonomi,Gudang A,Cerah,3,10.7,Truk Besar,1
+SHP0210,51.4,2.55,Ekonomi,Gudang B,Cerah,2,7.5,Truk Kecil,1
+SHP0211,98.7,2.34,Express,Gudang C,Hujan,3,2.6,Truk Kecil,0
+SHP0212,171.7,1.4,Express,Gudang A,Cerah,3,2.2,Truk Besar,1
+SHP0213,34.2,3.75,Reguler,Gudang C,Badai,4,1.0,Truk Kecil,0
+SHP0214,25.2,2.23,Ekonomi,Gudang B,Hujan,2,1.3,Truk Besar,1
+SHP0215,117.7,4.41,Express,Gudang A,Hujan,2,7.9,Motor,0
+SHP0216,,11.04,Ekonomi,Gudang C,Cerah,1,18.3,Motor,0
+SHP0217,84.8,2.65,Reguler,Gudang B,Cerah,1,7.7,Truk Kecil,0
+SHP0218,102.0,0.82,Ekonomi,Gudang A,Cerah,1,0.8,Truk Besar,0
+SHP0219,56.9,1.37,Reguler,Gudang A,Hujan,2,3.9,Motor,0
+SHP0220,37.2,0.85,Reguler,Gudang C,Cerah,1,4.9,Truk Besar,0
+SHP0221,89.3,1.04,Reguler,Gudang A,Cerah,1,1.4,Truk Kecil,0
+SHP0222,52.9,7.72,Reguler,Gudang A,Cerah,2,2.5,Motor,0
+SHP0223,34.2,3.26,Ekonomi,Gudang A,Cerah,1,6.7,Motor,0
+SHP0224,138.2,0.81,Reguler,Gudang A,Cerah,2,4.0,Truk Kecil,0
+SHP0225,95.6,4.59,Reguler,Gudang C,Cerah,2,2.8,Truk Besar,1
+SHP0226,129.6,7.45,Reguler,Gudang B,Badai,2,0.9,Truk Besar,1
+SHP0227,52.3,2.04,Ekonomi,Gudang B,Cerah,3,9.5,Truk Besar,0
+SHP0228,64.9,1.58,Reguler,Gudang C,Badai,3,7.0,Motor,0
+SHP0229,52.0,2.08,Reguler,Gudang B,Hujan,3,17.0,Truk Besar,0
+SHP0230,55.9,3.41,Ekonomi,Gudang A,Cerah,3,1.5,Motor,0
+SHP0231,113.0,4.54,Express,Gudang B,Hujan,1,8.1,Truk Kecil,0
+SHP0232,59.8,7.0,Express,Gudang B,Cerah,2,8.4,Truk Kecil,0
+SHP0233,125.4,7.17,Ekonomi,Gudang A,Cerah,4,5.7,Truk Kecil,0
+SHP0234,,7.02,Reguler,Gudang A,Hujan,2,2.8,Truk Kecil,0
+SHP0235,371.1,8.08,Express,Gudang A,Hujan,3,3.7,Truk Kecil,1
+SHP0236,40.2,4.61,Express,Gudang B,Cerah,3,5.4,Truk Besar,0
+SHP0237,177.2,0.8,Express,Gudang A,Badai,4,0.7,Truk Kecil,1
+SHP0238,93.9,2.45,Express,Gudang C,Cerah,3,8.4,Motor,0
+SHP0239,98.6,3.49,Reguler,,Cerah,2,5.5,Truk Kecil,0
+SHP0240,38.8,2.0,Reguler,Gudang A,Cerah,3,4.0,Truk Kecil,1
+SHP0241,73.8,5.64,Ekonomi,Gudang A,Cerah,1,5.7,Truk Kecil,0
+SHP0242,161.3,2.04,Express,Gudang A,Cerah,2,5.7,Truk Besar,0
+SHP0243,94.3,1.3,Reguler,Gudang A,Cerah,1,7.1,Truk Kecil,0
+SHP0244,104.9,8.63,Reguler,Gudang B,Cerah,4,6.0,Truk Besar,0
+SHP0245,82.4,,Reguler,Gudang C,Badai,1,2.6,Truk Besar,1
+SHP0246,210.7,3.24,Reguler,Gudang A,Badai,1,3.1,Truk Kecil,1
+SHP0247,98.1,5.71,Express,Gudang C,Cerah,2,5.6,Truk Kecil,0
+SHP0248,23.8,6.36,Reguler,Gudang A,Cerah,1,4.9,Truk Kecil,1
+SHP0249,63.4,3.57,Ekonomi,Gudang A,Hujan,1,13.3,Motor,0
+SHP0250,27.7,0.38,Reguler,Gudang A,Cerah,3,3.1,Motor,0
+SHP0251,12.0,1.58,Reguler,,Cerah,2,3.8,Motor,1
+SHP0252,70.5,1.89,Reguler,Gudang A,Hujan,6,4.1,Motor,0
+SHP0253,236.7,1.24,Ekonomi,Gudang B,Cerah,5,1.4,Motor,1
+SHP0254,102.6,3.19,Express,Gudang A,Hujan,2,5.7,Truk Kecil,0
+SHP0255,46.4,7.06,Reguler,Gudang B,Hujan,3,2.3,Motor,0
+SHP0256,54.0,1.84,Ekonomi,Gudang A,,5,3.6,Truk Besar,0
+SHP0257,207.5,1.1,Express,Gudang B,Cerah,4,2.5,Truk Kecil,0
+SHP0258,110.2,13.77,Reguler,Gudang B,Cerah,3,4.5,Motor,0
+SHP0259,102.6,1.89,Ekonomi,Gudang A,Cerah,6,5.8,Truk Kecil,0
+SHP0260,96.1,1.01,Reguler,Gudang B,Hujan,3,4.8,Truk Besar,0
+SHP0261,102.0,3.29,Ekonomi,Gudang C,Cerah,2,6.4,Truk Besar,1
+SHP0262,167.9,3.82,Reguler,Gudang A,Cerah,3,1.9,Motor,0
+SHP0263,142.5,,Ekonomi,Gudang B,Hujan,8,3.5,Truk Kecil,1
+SHP0264,114.5,5.12,Reguler,Gudang A,Hujan,1,15.4,Truk Besar,0
+SHP0265,50.5,1.84,Express,Gudang A,Cerah,1,3.5,Truk Kecil,0
+SHP0266,138.7,1.3,Reguler,,,2,7.3,Truk Kecil,0
+SHP0267,63.8,3.14,Reguler,Gudang B,Cerah,2,9.9,Truk Besar,0
+SHP0268,202.6,5.04,Express,Gudang B,Badai,4,0.8,Truk Besar,0
+SHP0269,43.5,1.64,Reguler,Gudang C,Cerah,3,5.8,Motor,0
+SHP0270,91.0,3.54,Reguler,Gudang B,Cerah,5,3.7,Truk Kecil,0
+SHP0271,99.0,2.52,Reguler,Gudang A,Badai,5,5.8,Truk Besar,1
+SHP0272,42.1,26.04,Express,Gudang B,Cerah,1,4.9,Motor,0
+SHP0273,304.7,1.54,Reguler,Gudang B,Hujan,1,7.3,Truk Kecil,0
+SHP0274,257.0,8.23,Reguler,Gudang C,Cerah,1,1.8,Truk Besar,0
+SHP0275,73.6,2.61,Reguler,Gudang B,Cerah,2,1.5,Motor,0
+SHP0276,164.3,2.46,Reguler,Gudang B,Cerah,3,6.8,Truk Kecil,0
+SHP0277,127.2,4.84,Ekonomi,Gudang A,,1,5.7,Truk Besar,1
+SHP0278,18.2,5.56,Reguler,Gudang C,Cerah,5,0.5,Truk Kecil,1
+SHP0279,117.1,7.49,Express,Gudang A,Cerah,3,13.9,Motor,0
+SHP0280,95.6,3.54,Express,Gudang A,Cerah,2,4.3,Motor,0
+SHP0281,105.0,1.68,Ekonomi,Gudang C,Cerah,3,4.6,Truk Kecil,0
+SHP0282,49.4,1.77,Reguler,Gudang A,Cerah,2,1.0,Motor,0
+SHP0283,83.5,4.09,Reguler,Gudang C,,1,5.4,Truk Kecil,0
+SHP0284,,4.33,Reguler,Gudang A,Hujan,1,6.6,Truk Kecil,0
+SHP0285,215.3,8.32,Reguler,Gudang A,Cerah,1,8.0,Truk Kecil,0
+SHP0286,123.6,,Reguler,Gudang B,Cerah,3,2.1,Truk Besar,0
+SHP0287,99.1,6.35,Ekonomi,Gudang B,Cerah,2,25.0,Truk Besar,0
+SHP0288,268.8,9.15,Express,Gudang A,Cerah,1,8.7,Truk Besar,0
+SHP0289,69.3,3.1,Reguler,,Hujan,3,9.6,Motor,1
+SHP0290,77.2,0.83,Reguler,Gudang A,Cerah,3,16.5,Truk Kecil,0
+SHP0291,30.5,1.06,Ekonomi,Gudang C,Hujan,3,4.6,Truk Kecil,0
+SHP0292,275.9,0.86,Reguler,Gudang A,Cerah,5,6.0,Truk Kecil,1
+SHP0293,186.2,9.71,Reguler,Gudang A,Hujan,4,0.5,Truk Besar,1
+SHP0294,180.5,1.38,Ekonomi,Gudang A,Hujan,4,0.9,Truk Kecil,1
+SHP0295,153.7,7.28,Ekonomi,Gudang B,,3,4.5,Truk Besar,0
+SHP0296,106.9,4.34,Ekonomi,,Hujan,2,5.6,Motor,0
+SHP0297,114.4,10.72,Ekonomi,Gudang B,Badai,4,4.5,Truk Kecil,1
+SHP0298,84.5,6.06,Reguler,Gudang A,Cerah,2,3.6,Truk Besar,0
+SHP0299,87.2,2.5,Reguler,Gudang B,Hujan,1,7.8,Truk Besar,0
+SHP0300,103.1,2.32,Express,Gudang C,Cerah,2,8.0,Truk Kecil,0
+SHP0301,265.8,2.91,Reguler,Gudang A,Cerah,1,3.8,Truk Besar,0
+SHP0302,142.8,3.13,Express,Gudang A,Hujan,4,5.3,Truk Kecil,1
+SHP0303,95.8,1.78,Reguler,Gudang C,,1,7.0,Truk Kecil,0
+SHP0304,68.3,2.65,Reguler,Gudang C,Cerah,4,6.0,Truk Kecil,0
+SHP0305,65.8,9.85,Express,Gudang C,Cerah,4,1.3,Truk Besar,0
+SHP0306,282.0,0.7,Reguler,Gudang A,Cerah,3,3.8,Motor,0
+SHP0307,138.3,3.34,Express,Gudang B,Hujan,3,3.4,Truk Besar,1
+SHP0308,103.9,1.32,Ekonomi,Gudang A,Cerah,3,12.2,Truk Kecil,0
+SHP0309,79.4,3.16,Ekonomi,Gudang A,Badai,1,2.4,Truk Kecil,0
+SHP0310,48.4,5.32,Express,Gudang B,Hujan,4,4.4,Motor,0
+SHP0311,95.3,2.6,Ekonomi,Gudang A,,2,4.0,Truk Kecil,1
+SHP0312,175.5,5.04,Express,Gudang A,Cerah,3,3.6,Motor,0
+SHP0313,,0.76,Ekonomi,Gudang A,Hujan,6,1.1,Truk Besar,1
+SHP0314,85.8,6.59,Ekonomi,,Badai,1,15.2,Truk Besar,1
+SHP0315,86.2,1.68,Reguler,Gudang A,Cerah,1,4.7,Motor,0
+SHP0316,106.8,4.47,Reguler,Gudang B,Cerah,2,7.1,Truk Besar,0
+SHP0317,35.3,3.15,Reguler,Gudang A,Cerah,2,6.2,Truk Kecil,0
+SHP0318,85.4,0.34,Reguler,Gudang C,Hujan,1,3.5,Truk Kecil,0
+SHP0319,57.1,1.48,Reguler,Gudang C,Cerah,4,4.6,Truk Kecil,0
+SHP0320,176.8,3.24,Ekonomi,,Hujan,3,11.2,Truk Kecil,1
+SHP0321,60.3,9.42,Reguler,Gudang B,Cerah,2,1.4,Truk Kecil,0
+SHP0322,144.8,3.42,Reguler,Gudang A,Hujan,2,4.7,Truk Kecil,0
+SHP0323,268.0,3.34,Ekonomi,Gudang A,Hujan,2,6.1,Truk Besar,1
+SHP0324,81.1,0.88,Reguler,Gudang A,Badai,1,3.7,Truk Besar,1
+SHP0325,67.3,8.54,Reguler,Gudang A,Hujan,4,3.6,Truk Besar,1
+SHP0326,112.7,11.54,Ekonomi,Gudang A,Cerah,4,7.5,Motor,0
+SHP0327,99.4,2.78,Ekonomi,Gudang C,Hujan,3,4.2,Truk Besar,1
+SHP0328,52.2,2.28,Reguler,Gudang C,Cerah,3,16.7,Truk Besar,0
+SHP0329,134.2,0.74,Reguler,Gudang B,Cerah,5,7.6,Truk Kecil,0
+SHP0330,368.7,5.51,Reguler,,Hujan,3,12.8,Truk Besar,0
+SHP0331,84.1,23.61,Ekonomi,Gudang C,Badai,2,8.0,Motor,1
+SHP0332,87.2,4.82,Ekonomi,Gudang C,Hujan,2,2.3,Motor,0
+SHP0333,50.4,7.47,Reguler,Gudang A,Cerah,1,4.5,Truk Kecil,0
+SHP0334,122.4,4.19,Express,Gudang A,Hujan,2,5.0,Motor,0
+SHP0335,44.2,1.24,Reguler,Gudang A,Hujan,2,5.0,Motor,0
+SHP0336,48.4,7.92,Express,Gudang A,Cerah,5,7.5,Truk Kecil,0
+SHP0337,,1.01,Reguler,Gudang C,Cerah,2,7.1,Truk Besar,0
+SHP0338,,2.3,Reguler,Gudang A,Hujan,4,5.2,Truk Kecil,0
+SHP0339,200.9,3.4,Reguler,Gudang A,Cerah,1,1.6,Truk Besar,0
+SHP0340,268.0,5.51,Reguler,Gudang A,Badai,3,14.0,Truk Kecil,0
+SHP0341,117.7,3.79,Ekonomi,,Hujan,2,3.7,Truk Kecil,0
+SHP0342,142.6,3.7,Ekonomi,Gudang A,Hujan,4,3.3,Motor,1
+SHP0343,353.9,1.48,Express,Gudang B,Hujan,3,0.5,Motor,1
+SHP0344,87.5,0.97,Express,Gudang A,Badai,3,7.9,Truk Besar,0
+SHP0345,67.7,2.86,Reguler,Gudang B,Badai,3,9.8,Truk Kecil,0
+SHP0346,41.3,,Reguler,Gudang C,Cerah,1,9.6,Truk Kecil,0
+SHP0347,102.2,0.95,Ekonomi,Gudang C,Cerah,1,0.5,Truk Besar,1
+SHP0348,260.2,0.99,Ekonomi,Gudang C,Hujan,3,10.5,Truk Kecil,1
+SHP0349,185.6,1.84,Reguler,,Badai,3,3.8,Truk Kecil,1
+SHP0350,53.9,0.62,Ekonomi,Gudang A,Hujan,2,3.9,Truk Besar,1
+SHP0351,57.1,0.92,Ekonomi,Gudang A,Cerah,3,2.7,Truk Besar,0
+SHP0352,71.7,0.73,Ekonomi,Gudang A,Cerah,3,7.3,Motor,1
+SHP0353,120.3,3.14,Reguler,Gudang A,Cerah,5,9.8,Truk Besar,0
+SHP0354,87.1,3.77,Express,Gudang B,Hujan,1,5.1,Truk Kecil,0
+SHP0355,114.4,13.54,Reguler,Gudang A,Badai,1,3.8,Truk Besar,1
+SHP0356,120.6,0.82,Reguler,Gudang A,Cerah,1,10.6,Truk Besar,0
+SHP0357,81.9,1.58,Reguler,Gudang B,Cerah,4,4.6,Truk Besar,0
+SHP0358,96.9,5.64,Reguler,Gudang B,,3,5.8,Motor,0
+SHP0359,113.8,2.29,Reguler,,Cerah,1,3.5,Truk Besar,0
+SHP0360,,2.09,Ekonomi,Gudang A,Cerah,2,6.2,Truk Kecil,1
+SHP0361,138.0,10.67,Express,Gudang A,Cerah,3,7.0,Truk Besar,0
+SHP0362,335.7,2.07,Ekonomi,Gudang C,Cerah,1,2.6,Motor,0
+SHP0363,146.2,1.08,Reguler,Gudang A,Hujan,3,1.4,Truk Besar,0
+SHP0364,103.2,0.95,Reguler,Gudang B,Cerah,4,4.3,Truk Besar,0
+SHP0365,33.2,3.56,Express,Gudang A,Hujan,5,1.5,Truk Kecil,0
+SHP0366,128.0,3.47,Ekonomi,Gudang A,,4,4.4,Truk Kecil,1
+SHP0367,28.1,0.91,Reguler,Gudang B,,2,10.0,Truk Kecil,1
+SHP0368,39.8,1.24,Reguler,Gudang B,Hujan,1,4.0,Truk Besar,0
+SHP0369,173.4,4.17,Express,,,1,0.2,Motor,0
+SHP0370,157.4,4.31,Ekonomi,Gudang B,Badai,1,2.2,Truk Besar,1
+SHP0371,90.2,1.62,Ekonomi,Gudang B,Badai,3,5.8,Truk Kecil,1
+SHP0372,32.7,4.47,Ekonomi,Gudang A,Badai,4,5.7,Truk Kecil,1
+SHP0373,78.1,4.3,Reguler,Gudang A,Cerah,1,2.6,Truk Besar,1
+SHP0374,64.0,0.65,Reguler,Gudang A,Hujan,5,7.3,Motor,0
+SHP0375,150.5,2.12,Ekonomi,Gudang B,Hujan,1,2.6,Motor,0
+SHP0376,431.6,3.79,Ekonomi,,Hujan,5,13.3,Truk Kecil,1
+SHP0377,114.5,1.72,Ekonomi,,Cerah,2,9.1,Truk Besar,0
+SHP0378,,,Reguler,Gudang A,Cerah,3,22.2,Motor,0
+SHP0379,46.5,2.17,Reguler,Gudang A,Hujan,5,7.5,Truk Kecil,0
+SHP0380,95.9,4.96,Reguler,Gudang A,Cerah,1,6.0,Truk Kecil,0
+SHP0381,88.7,9.62,Ekonomi,Gudang C,Cerah,4,1.7,Motor,1
+SHP0382,47.1,0.47,Ekonomi,Gudang C,Cerah,4,5.3,Truk Kecil,0
+SHP0383,107.3,21.99,Reguler,Gudang A,Hujan,2,1.8,Motor,1
+SHP0384,47.1,1.1,Ekonomi,Gudang B,Cerah,4,10.0,Truk Kecil,1
+SHP0385,205.0,5.84,Reguler,Gudang A,Hujan,4,2.7,Truk Kecil,1
+SHP0386,198.5,7.3,Reguler,Gudang A,Hujan,1,21.7,Truk Kecil,0
+SHP0387,201.4,5.97,Express,Gudang A,Cerah,1,4.6,Truk Besar,0
+SHP0388,73.1,3.06,Reguler,,Badai,3,19.9,Truk Kecil,0
+SHP0389,139.0,1.07,Reguler,Gudang A,Hujan,1,1.2,Motor,1
+SHP0390,91.3,4.49,Reguler,Gudang A,Badai,4,3.5,Truk Besar,1
+SHP0391,77.3,1.53,Reguler,Gudang B,Hujan,2,1.5,Truk Kecil,0
+SHP0392,79.8,0.36,Reguler,Gudang A,,7,1.8,Truk Besar,1
+SHP0393,42.7,26.13,Reguler,Gudang C,,2,5.0,Truk Kecil,0
+SHP0394,38.9,4.79,Ekonomi,Gudang C,Badai,7,0.8,Truk Kecil,1
+SHP0395,166.7,11.64,Reguler,Gudang A,Cerah,6,7.8,Truk Kecil,1
+SHP0396,87.9,1.31,Reguler,Gudang B,,5,4.6,Truk Besar,0
+SHP0397,114.5,8.79,Express,Gudang C,Hujan,7,3.2,Truk Kecil,1
+SHP0398,190.8,9.7,Reguler,Gudang A,Hujan,3,3.7,Truk Besar,0
+SHP0399,32.2,9.43,Reguler,Gudang B,Hujan,5,3.4,Truk Kecil,1
+SHP0400,59.8,2.67,Express,Gudang B,Hujan,5,24.2,Truk Besar,1
+SHP0401,111.5,1.04,Express,Gudang A,Cerah,4,4.1,Truk Kecil,0
+SHP0402,128.4,2.36,Ekonomi,Gudang A,Hujan,1,4.4,Truk Besar,1
+SHP0403,77.9,0.47,Ekonomi,Gudang A,Cerah,2,3.5,Motor,1
+SHP0404,194.2,0.7,Reguler,Gudang B,Cerah,1,9.9,Truk Besar,0
+SHP0405,114.1,2.93,Ekonomi,Gudang A,Badai,4,6.1,Truk Kecil,1
+SHP0406,45.2,1.23,Reguler,Gudang A,Hujan,1,5.8,Motor,0
+SHP0407,54.3,2.38,Express,Gudang C,Hujan,3,0.8,Truk Kecil,0
+SHP0408,167.9,2.49,Reguler,Gudang A,Cerah,3,4.6,Motor,0
+SHP0409,134.5,12.74,Reguler,Gudang A,Cerah,2,10.2,Truk Kecil,0
+SHP0410,29.0,7.68,Express,Gudang C,Badai,1,2.4,Truk Besar,0
+SHP0411,238.9,2.62,Ekonomi,Gudang B,Badai,2,10.8,Motor,0
+SHP0412,146.7,7.15,Ekonomi,Gudang B,Cerah,5,6.2,Motor,1
+SHP0413,,1.46,Reguler,Gudang A,Hujan,2,6.2,Motor,1
+SHP0414,77.5,,Ekonomi,Gudang B,Cerah,4,7.7,Truk Kecil,1
+SHP0415,82.1,5.63,Express,Gudang A,Cerah,2,3.3,Truk Besar,0
+SHP0416,47.8,1.01,Express,Gudang B,Hujan,3,4.5,Truk Besar,0
+SHP0417,517.5,2.17,Ekonomi,Gudang A,Cerah,5,10.3,Truk Kecil,1
+SHP0418,88.8,0.94,Reguler,Gudang A,Hujan,1,12.7,Motor,0
+SHP0419,279.2,2.99,Ekonomi,Gudang C,Badai,1,10.9,Truk Kecil,0
+SHP0420,65.3,10.03,Ekonomi,Gudang B,Cerah,5,13.4,Truk Besar,0
+SHP0421,110.7,1.49,Ekonomi,Gudang C,Hujan,1,11.1,Truk Besar,0
+SHP0422,33.6,3.26,Reguler,Gudang A,Cerah,1,1.1,Truk Kecil,0
+SHP0423,77.6,1.33,Reguler,Gudang A,Cerah,2,7.2,Truk Kecil,0
+SHP0424,188.6,,Reguler,Gudang A,Cerah,3,1.2,Truk Besar,1
+SHP0425,44.1,1.01,Ekonomi,Gudang A,Cerah,4,2.1,Truk Besar,1
+SHP0426,199.7,8.7,Ekonomi,Gudang A,,2,1.6,Motor,1
+SHP0427,123.9,17.99,Reguler,Gudang A,Hujan,4,2.5,Truk Besar,0
+SHP0428,50.5,4.0,Express,,Cerah,1,5.5,Truk Besar,0
+SHP0429,71.8,1.53,Express,Gudang A,Cerah,3,2.2,Truk Besar,0
+SHP0430,73.8,4.78,Reguler,Gudang C,Badai,1,5.8,Truk Kecil,0
+SHP0431,96.3,2.08,Ekonomi,Gudang A,Cerah,2,10.3,Truk Kecil,1
+SHP0432,,5.16,Reguler,Gudang C,Hujan,2,6.7,Motor,0
+SHP0433,58.1,3.43,Reguler,Gudang A,Cerah,1,0.8,Motor,0
+SHP0434,81.6,3.4,Reguler,Gudang A,Hujan,2,4.2,Truk Besar,0
+SHP0435,51.0,4.42,Ekonomi,Gudang C,Cerah,1,8.2,Truk Kecil,0
+SHP0436,43.0,1.71,Reguler,Gudang A,Cerah,2,4.0,Truk Besar,0
+SHP0437,96.4,1.97,Reguler,Gudang A,Cerah,4,6.8,Truk Kecil,0
+SHP0438,176.6,0.69,Reguler,Gudang B,Hujan,2,2.3,Truk Besar,0
+SHP0439,36.8,1.91,Express,Gudang A,Cerah,3,4.0,Truk Kecil,0
+SHP0440,99.7,0.87,Reguler,Gudang A,Cerah,2,8.7,Truk Besar,0
+SHP0441,65.2,2.42,Ekonomi,Gudang B,Cerah,4,1.8,Truk Kecil,1
+SHP0442,52.7,1.26,Express,Gudang B,,2,4.8,Motor,0
+SHP0443,173.2,2.95,Express,Gudang A,Cerah,3,4.4,Motor,0
+SHP0444,71.0,3.91,Reguler,Gudang B,Cerah,5,3.6,Truk Kecil,0
+SHP0445,263.5,0.87,Reguler,Gudang B,Cerah,4,6.6,Motor,0
+SHP0446,59.9,1.42,Ekonomi,Gudang C,Hujan,4,11.4,Truk Besar,1
+SHP0447,127.9,1.28,Ekonomi,Gudang A,Hujan,2,4.1,Truk Besar,1
+SHP0448,85.8,4.94,Express,Gudang A,Cerah,2,2.9,Truk Besar,0
+SHP0449,60.9,10.64,Ekonomi,Gudang B,Cerah,3,4.1,Motor,1
+SHP0450,145.8,5.37,Express,Gudang A,Cerah,2,12.1,Truk Besar,0
+SHP0451,90.0,2.06,Express,Gudang C,Cerah,1,2.4,Truk Besar,0
+SHP0452,147.2,8.78,Reguler,Gudang C,Cerah,5,2.0,Truk Besar,1
+SHP0453,96.5,0.81,Reguler,Gudang A,,2,3.2,Truk Kecil,0
+SHP0454,49.1,9.02,Reguler,Gudang B,Cerah,4,8.2,Motor,0
+SHP0455,93.1,1.61,Reguler,Gudang A,Badai,2,5.0,Truk Kecil,0
+SHP0456,102.9,,Reguler,Gudang C,Cerah,2,8.0,Truk Kecil,0
+SHP0457,185.5,22.66,Reguler,Gudang A,Cerah,2,1.8,Motor,1
+SHP0458,55.2,9.61,Reguler,Gudang A,Hujan,4,4.2,Motor,0
+SHP0459,97.0,1.19,Reguler,Gudang A,Cerah,4,2.0,Truk Besar,0
+SHP0460,32.5,3.11,Reguler,Gudang B,,2,2.1,Truk Kecil,1
+SHP0461,151.9,2.29,Express,Gudang A,Hujan,4,6.4,Truk Kecil,0
+SHP0462,49.3,2.95,Ekonomi,Gudang C,Cerah,4,4.2,Motor,0
+SHP0463,30.7,0.83,Express,Gudang B,Cerah,1,17.5,Truk Besar,0
+SHP0464,95.7,1.58,Express,Gudang B,Badai,5,11.0,Truk Besar,0
+SHP0465,204.1,3.95,Express,Gudang B,Badai,1,5.2,Motor,0
+SHP0466,36.9,3.25,Reguler,Gudang A,Badai,2,4.1,Motor,1
+SHP0467,49.0,,Reguler,Gudang C,Cerah,1,1.3,Truk Besar,0
+SHP0468,61.4,2.9,Ekonomi,,Hujan,4,0.9,Motor,0
+SHP0469,47.7,17.8,Ekonomi,Gudang A,Hujan,3,10.5,Motor,1
+SHP0470,127.3,1.53,Reguler,Gudang A,Cerah,4,3.1,Motor,0
+SHP0471,58.9,3.34,Reguler,Gudang A,Badai,1,6.0,Motor,0
+SHP0472,62.2,0.59,Ekonomi,Gudang A,Cerah,3,5.3,Truk Besar,0
+SHP0473,145.4,1.0,Ekonomi,Gudang A,Hujan,1,8.3,Truk Besar,0
+SHP0474,,7.87,Express,Gudang A,Cerah,2,15.4,Truk Kecil,0
+SHP0475,131.8,1.28,Ekonomi,Gudang C,Cerah,3,9.0,Truk Kecil,1
+SHP0476,52.9,4.16,Express,Gudang A,Cerah,2,4.4,Truk Besar,0
+SHP0477,45.2,2.59,Ekonomi,Gudang B,Badai,1,12.4,Truk Kecil,0
+SHP0478,30.2,1.18,Reguler,Gudang A,Cerah,4,7.3,Motor,0
+SHP0479,333.5,2.06,Reguler,Gudang B,Badai,2,4.5,Motor,1
+SHP0480,80.8,1.8,Express,Gudang B,Cerah,1,5.7,Truk Kecil,0
+SHP0481,116.6,1.84,Reguler,Gudang A,Cerah,2,9.5,Truk Kecil,0
+SHP0482,97.5,4.97,Express,Gudang C,Cerah,2,12.2,Truk Kecil,0
+SHP0483,110.4,4.58,Reguler,Gudang A,Badai,2,3.1,Truk Kecil,0
+SHP0484,102.7,1.71,Express,Gudang A,Cerah,1,4.0,Motor,0
+SHP0485,343.9,1.32,Ekonomi,Gudang B,Hujan,3,1.4,Truk Kecil,1
+SHP0486,50.6,3.41,Reguler,Gudang A,Cerah,4,9.3,Motor,0
+SHP0487,36.1,2.51,Ekonomi,Gudang C,Badai,2,4.3,Truk Besar,1
+SHP0488,51.5,6.19,Express,Gudang A,Hujan,4,14.1,Truk Besar,1
+SHP0489,41.8,22.74,Ekonomi,Gudang A,Cerah,4,12.9,Truk Kecil,1
+SHP0490,161.7,5.34,Reguler,Gudang B,Cerah,5,5.9,Truk Besar,1
+SHP0491,169.6,2.64,Reguler,Gudang C,Cerah,3,6.1,Truk Kecil,0
+SHP0492,53.3,2.37,Express,Gudang C,Cerah,3,2.7,Truk Kecil,0
+SHP0493,40.3,1.37,Ekonomi,Gudang A,Cerah,2,2.8,Truk Kecil,0
+SHP0494,79.0,1.32,Express,Gudang B,Hujan,4,5.2,Truk Besar,0
+SHP0495,245.7,1.22,Ekonomi,Gudang A,Cerah,4,4.2,Truk Besar,1
+SHP0496,15.9,1.98,Reguler,Gudang B,Cerah,6,15.0,Truk Besar,0
+SHP0497,140.1,1.93,Ekonomi,Gudang A,Cerah,2,3.0,Motor,1
+SHP0498,49.4,4.93,Ekonomi,Gudang C,Badai,2,7.9,Motor,0
+SHP0499,195.6,1.98,Express,Gudang B,Cerah,1,4.4,Truk Besar,0
+SHP0500,49.4,2.32,Reguler,Gudang A,Cerah,4,5.6,Truk Besar,0
+SHP0501,82.6,1.03,Express,Gudang A,Cerah,4,6.8,Truk Kecil,0
+SHP0502,37.4,,Reguler,Gudang A,Cerah,2,1.9,Truk Kecil,0
+SHP0503,52.7,4.08,Express,Gudang C,Cerah,4,8.7,Truk Besar,0
+SHP0504,244.9,11.37,Express,Gudang B,,1,11.7,Motor,0
+SHP0505,169.6,5.14,Reguler,Gudang B,Cerah,2,10.7,Motor,0
+SHP0506,76.6,8.95,Reguler,Gudang C,Cerah,3,4.5,Truk Kecil,0
+SHP0507,56.5,2.23,Reguler,Gudang A,Hujan,4,2.5,Truk Besar,0
+SHP0508,29.1,,Reguler,Gudang C,Cerah,4,9.3,Truk Kecil,0
+SHP0509,77.0,23.67,Ekonomi,Gudang A,Cerah,2,3.3,Truk Kecil,0
+SHP0510,97.5,1.02,Reguler,Gudang A,Cerah,3,6.0,Truk Kecil,0
+SHP0511,94.2,6.97,Reguler,Gudang A,Cerah,3,0.8,Motor,0
+SHP0512,93.6,10.57,Reguler,Gudang B,Hujan,3,1.2,Motor,0
+SHP0513,48.0,,Reguler,Gudang A,Cerah,1,4.4,Motor,0
+SHP0514,95.3,5.01,Express,Gudang C,Cerah,3,4.3,Motor,0
+SHP0515,97.0,7.57,Ekonomi,Gudang B,Cerah,4,2.1,Truk Kecil,1
+SHP0516,230.2,1.59,Ekonomi,Gudang B,Cerah,3,0.9,Truk Kecil,1
+SHP0517,334.7,3.8,Ekonomi,Gudang A,Hujan,3,6.5,Truk Besar,1
+SHP0518,91.0,1.34,Ekonomi,Gudang B,Cerah,4,1.0,Truk Besar,1
+SHP0519,60.5,1.56,Reguler,Gudang B,Cerah,1,2.8,Truk Kecil,0
+SHP0520,95.4,1.64,Reguler,Gudang A,Cerah,5,8.4,Motor,1
+SHP0521,67.0,2.42,Ekonomi,Gudang B,Hujan,1,4.9,Truk Kecil,1
+SHP0522,61.4,3.06,Reguler,Gudang C,Cerah,3,6.5,Motor,1
+SHP0523,95.8,3.94,Express,Gudang C,Hujan,5,5.6,Truk Kecil,0
+SHP0524,50.5,0.85,Reguler,Gudang A,Badai,1,5.7,Truk Kecil,0
+SHP0525,147.5,13.76,Ekonomi,Gudang A,Cerah,1,4.4,Truk Besar,1
+SHP0526,93.0,7.01,Reguler,Gudang C,Cerah,2,2.1,Truk Kecil,1
+SHP0527,117.0,4.93,Reguler,Gudang A,Hujan,1,10.6,Truk Besar,0
+SHP0528,88.3,2.03,Reguler,Gudang C,Cerah,4,5.8,Truk Kecil,0
+SHP0529,,2.53,Ekonomi,Gudang B,Cerah,6,5.5,Truk Kecil,0
+SHP0530,53.7,4.26,Express,Gudang A,Cerah,1,25.0,Truk Kecil,0
+SHP0531,85.3,3.81,Express,Gudang C,Hujan,3,2.1,Truk Besar,0
+SHP0532,69.6,0.69,Reguler,Gudang B,Badai,2,10.6,Motor,1
+SHP0533,115.8,4.99,Reguler,Gudang B,Badai,3,5.9,Motor,1
+SHP0534,99.2,29.68,Ekonomi,Gudang C,Cerah,4,1.6,Motor,1
+SHP0535,41.0,0.6,Ekonomi,Gudang B,Cerah,4,3.2,Truk Kecil,1
+SHP0536,103.9,6.15,Express,Gudang C,Badai,2,3.7,Truk Besar,1
+SHP0537,41.6,3.68,Ekonomi,Gudang A,Hujan,3,1.3,Truk Kecil,0
+SHP0538,66.6,2.48,Express,Gudang A,Badai,4,3.4,Truk Besar,0
+SHP0539,82.2,8.38,Reguler,Gudang B,Hujan,1,8.9,Truk Kecil,0
+SHP0540,25.8,1.03,Express,Gudang A,Hujan,4,11.9,Truk Kecil,0
+SHP0541,105.6,3.11,Reguler,Gudang B,Hujan,1,6.3,Truk Kecil,0
+SHP0542,109.7,9.04,Reguler,Gudang B,Cerah,6,5.5,Motor,1
+SHP0543,89.8,,Reguler,Gudang B,Cerah,4,4.5,Truk Kecil,0
+SHP0544,75.5,1.93,Express,Gudang C,Cerah,1,2.7,Motor,0
+SHP0545,78.0,2.99,Ekonomi,Gudang B,Badai,1,3.7,Motor,0
+SHP0546,52.7,1.89,Ekonomi,Gudang C,Badai,4,6.6,Motor,1
+SHP0547,83.5,9.69,Reguler,Gudang B,Hujan,2,1.4,Motor,0
+SHP0548,69.5,1.29,Ekonomi,Gudang C,Cerah,4,4.3,Truk Kecil,1
+SHP0549,105.6,5.57,Ekonomi,Gudang A,Cerah,3,5.5,Truk Kecil,0
+SHP0550,45.5,0.97,Ekonomi,Gudang A,Cerah,2,6.0,Truk Kecil,0
+SHP0551,115.9,4.71,Express,Gudang B,,2,1.2,Truk Kecil,0
+SHP0552,109.2,2.49,Ekonomi,,Cerah,4,13.4,Truk Besar,0
+SHP0553,90.7,0.32,Reguler,Gudang C,Cerah,1,7.5,Truk Kecil,0
+SHP0554,74.8,2.7,Reguler,Gudang A,Hujan,1,2.4,Truk Kecil,0
+SHP0555,142.5,1.13,Reguler,Gudang B,Hujan,3,3.5,Truk Kecil,0
+SHP0556,33.7,1.89,Express,Gudang A,Cerah,4,8.7,Truk Kecil,0
+SHP0557,134.2,9.63,Reguler,Gudang B,Cerah,3,9.7,Truk Kecil,1
+SHP0558,116.5,1.08,Reguler,Gudang C,Cerah,2,2.7,Truk Besar,0
+SHP0559,119.6,1.14,Reguler,Gudang C,,4,2.2,Truk Besar,0
+SHP0560,127.6,8.89,Reguler,,,2,11.6,Truk Kecil,0
+SHP0561,65.0,2.99,Reguler,Gudang B,Cerah,2,7.2,Truk Besar,0
+SHP0562,84.0,9.66,Reguler,Gudang B,Hujan,3,4.8,Motor,0
+SHP0563,150.5,3.55,Express,Gudang A,Cerah,1,3.4,Truk Kecil,0
+SHP0564,131.6,1.32,Reguler,Gudang B,Cerah,2,4.5,Truk Besar,1
+SHP0565,113.8,2.57,Reguler,Gudang C,Hujan,2,2.2,Motor,0
+SHP0566,37.2,7.47,Ekonomi,Gudang C,Hujan,3,9.7,Truk Besar,0
+SHP0567,141.1,5.89,Express,,Hujan,3,5.9,Truk Kecil,0
+SHP0568,212.8,2.72,Ekonomi,Gudang B,Cerah,4,6.5,Truk Kecil,1
+SHP0569,191.8,2.83,Ekonomi,Gudang C,Cerah,3,21.5,Truk Besar,0
+SHP0570,115.8,2.48,Ekonomi,Gudang A,Cerah,2,6.7,Truk Besar,0
+SHP0571,36.1,1.69,Reguler,Gudang C,Badai,2,2.0,Motor,1
+SHP0572,183.6,13.31,Reguler,Gudang B,Hujan,3,3.1,Truk Kecil,1
+SHP0573,90.4,2.73,Ekonomi,Gudang C,Hujan,1,10.3,Truk Besar,0
+SHP0574,19.2,1.07,Reguler,Gudang A,Cerah,7,11.8,Truk Kecil,0
+SHP0575,127.1,1.84,Ekonomi,Gudang C,Badai,2,6.0,Truk Besar,1
+SHP0576,37.7,4.94,Reguler,Gudang C,Cerah,3,4.0,Motor,0
+SHP0577,42.8,4.61,Reguler,Gudang A,Cerah,5,9.4,Truk Besar,1
+SHP0578,65.8,2.43,Ekonomi,Gudang B,Hujan,3,2.1,Truk Kecil,0
+SHP0579,227.5,1.57,Reguler,Gudang A,Hujan,4,2.3,Truk Kecil,1
+SHP0580,78.2,2.77,Reguler,Gudang B,Hujan,3,4.6,Truk Kecil,0
+SHP0581,118.6,0.69,Ekonomi,Gudang B,Cerah,4,7.0,Truk Kecil,1
+SHP0582,309.9,0.93,Reguler,Gudang B,Cerah,5,5.9,Truk Kecil,1
+SHP0583,280.4,5.24,Ekonomi,Gudang C,,3,6.3,Motor,1
+SHP0584,93.0,1.83,Reguler,Gudang A,Cerah,2,1.7,Truk Besar,0
+SHP0585,85.0,3.7,Reguler,Gudang A,Cerah,5,3.7,Truk Kecil,1
+SHP0586,43.8,7.4,Reguler,Gudang C,Cerah,2,4.8,Motor,0
+SHP0587,63.3,4.64,Reguler,Gudang A,Hujan,2,3.7,Truk Besar,1
+SHP0588,131.2,2.76,Reguler,Gudang A,,1,3.1,Truk Kecil,0
+SHP0589,128.7,15.65,Ekonomi,Gudang A,Cerah,3,7.6,Truk Besar,0
+SHP0590,106.9,4.71,Reguler,Gudang B,Cerah,3,4.0,Truk Kecil,0
+SHP0591,189.9,2.03,Reguler,Gudang A,Hujan,4,2.4,Truk Kecil,0
+SHP0592,60.2,4.96,Reguler,Gudang C,Badai,4,10.4,Truk Besar,1
+SHP0593,95.9,3.8,Express,Gudang B,Cerah,2,5.6,Truk Kecil,0
+SHP0594,160.0,1.34,Ekonomi,Gudang C,Hujan,4,1.0,Truk Besar,1
+SHP0595,145.4,2.89,Reguler,Gudang B,Badai,5,6.9,Truk Besar,1
+SHP0596,199.6,2.37,Express,Gudang C,Hujan,2,17.2,Truk Besar,0
+SHP0597,128.8,0.54,Express,Gudang A,Cerah,3,9.6,Truk Kecil,0
+SHP0598,81.4,2.36,Reguler,Gudang A,Cerah,2,11.1,Motor,0
+SHP0599,125.9,2.15,Reguler,Gudang B,Hujan,4,12.1,Motor,0
+SHP0600,,1.9,Ekonomi,Gudang B,Hujan,4,6.9,Motor,0
+SHP0601,34.3,0.7,Reguler,Gudang B,Badai,4,2.9,Truk Kecil,0
+SHP0602,145.1,,Ekonomi,Gudang C,Cerah,1,10.3,Truk Besar,1
+SHP0603,96.0,2.63,Reguler,Gudang A,Cerah,2,1.8,Truk Kecil,0
+SHP0604,121.6,2.96,Reguler,Gudang A,Hujan,1,5.5,Truk Kecil,0
+SHP0605,33.0,1.07,Reguler,Gudang B,Hujan,3,7.9,Motor,1
+SHP0606,78.5,4.57,Reguler,Gudang B,Cerah,4,6.4,Truk Kecil,0
+SHP0607,67.4,1.0,Reguler,Gudang A,,3,3.8,Motor,0
+SHP0608,56.7,2.26,Reguler,Gudang A,Cerah,1,1.9,Truk Kecil,0
+SHP0609,23.0,7.95,Reguler,Gudang A,Badai,2,16.7,Truk Kecil,0
+SHP0610,80.0,1.54,Reguler,Gudang A,Cerah,3,8.5,Truk Besar,0
+SHP0611,178.3,1.79,Reguler,Gudang A,Cerah,2,3.2,Truk Kecil,0
+SHP0612,127.4,6.57,Reguler,Gudang A,Hujan,5,2.0,Truk Besar,1
+SHP0613,67.3,1.98,Reguler,Gudang A,Cerah,5,5.7,Motor,0
+SHP0614,98.5,,Ekonomi,Gudang A,Cerah,3,5.5,Truk Kecil,1
+SHP0615,162.7,3.26,Reguler,Gudang A,Cerah,2,5.9,Truk Besar,0
+SHP0616,16.5,6.44,Express,Gudang A,Cerah,5,12.8,Truk Kecil,0
+SHP0617,91.7,0.44,Reguler,Gudang A,Cerah,4,2.8,Motor,0
+SHP0618,141.6,1.38,Express,Gudang A,Cerah,6,7.1,Truk Kecil,0
+SHP0619,155.0,1.19,Reguler,Gudang C,Cerah,2,1.1,Truk Kecil,0
+SHP0620,300.5,1.11,Reguler,Gudang C,Cerah,2,4.2,Truk Besar,0
+SHP0621,208.1,1.35,Reguler,Gudang A,Hujan,4,13.3,Motor,0
+SHP0622,121.9,1.36,Ekonomi,Gudang A,,2,1.6,Motor,0
+SHP0623,121.1,3.48,Reguler,Gudang A,Cerah,1,9.1,Truk Besar,0
+SHP0624,165.9,1.31,Reguler,Gudang B,Cerah,4,3.8,Truk Kecil,1
+SHP0625,70.1,3.01,Reguler,Gudang A,Badai,4,4.5,Truk Kecil,1
+SHP0626,,3.78,Ekonomi,Gudang B,Cerah,5,3.3,Truk Kecil,1
+SHP0627,179.3,1.49,Reguler,Gudang B,Cerah,2,7.3,Truk Kecil,0
+SHP0628,355.1,3.03,Reguler,Gudang B,Cerah,4,7.8,Truk Kecil,0
+SHP0629,89.7,10.4,Express,Gudang C,Hujan,1,9.8,Truk Besar,0
+SHP0630,96.4,3.54,Ekonomi,Gudang A,Cerah,1,3.9,Truk Kecil,0
+SHP0631,113.2,1.61,Express,Gudang A,Cerah,4,2.8,Truk Besar,0
+SHP0632,238.2,2.58,Reguler,Gudang A,Hujan,2,11.3,Truk Kecil,0
+SHP0633,97.5,1.28,Reguler,Gudang B,Cerah,2,3.1,Truk Kecil,0
+SHP0634,258.5,3.39,Reguler,Gudang B,Cerah,4,7.7,Truk Kecil,1
+SHP0635,53.1,5.51,Reguler,Gudang A,Cerah,5,3.0,Motor,0
+SHP0636,88.2,,Ekonomi,Gudang A,Cerah,1,7.6,Motor,0
+SHP0637,87.5,2.29,Reguler,Gudang B,Cerah,1,25.0,Truk Kecil,0
+SHP0638,165.9,6.75,Reguler,Gudang A,Hujan,2,9.0,Truk Kecil,0
+SHP0639,196.3,1.81,Ekonomi,Gudang A,Cerah,4,2.8,Truk Kecil,1
+SHP0640,37.3,3.17,Ekonomi,Gudang A,Cerah,3,5.4,Truk Besar,0
+SHP0641,54.9,1.18,Ekonomi,Gudang C,Hujan,2,6.2,Truk Kecil,0
+SHP0642,123.8,1.39,Reguler,Gudang A,Hujan,3,4.9,Truk Besar,0
+SHP0643,64.8,1.79,Reguler,Gudang B,Hujan,3,9.1,Truk Kecil,0
+SHP0644,37.0,15.5,Reguler,Gudang A,,6,9.0,Truk Kecil,0
+SHP0645,195.4,1.96,Express,Gudang A,Badai,2,6.3,Motor,0
+SHP0646,137.2,1.78,Ekonomi,Gudang A,Cerah,2,14.8,Truk Besar,0
+SHP0647,137.1,1.73,Ekonomi,Gudang A,Hujan,3,2.5,Truk Kecil,1
+SHP0648,73.0,2.38,Ekonomi,Gudang B,Cerah,4,3.2,Truk Kecil,1
+SHP0649,194.2,4.59,Reguler,Gudang A,Cerah,4,0.4,Truk Kecil,1
+SHP0650,85.1,3.16,Express,Gudang A,Hujan,4,6.0,Truk Kecil,0
+SHP0651,202.9,14.1,Reguler,Gudang C,Hujan,1,4.1,Motor,0
+SHP0652,55.0,3.23,Reguler,Gudang C,Badai,2,7.1,Truk Besar,1
+SHP0653,57.1,8.65,Reguler,Gudang A,Hujan,2,2.8,Truk Kecil,1
+SHP0654,113.6,3.39,Reguler,Gudang A,Cerah,3,2.5,Motor,0
+SHP0655,63.0,4.41,Reguler,Gudang B,Cerah,1,5.5,Motor,0
+SHP0656,154.3,0.86,Reguler,Gudang A,Hujan,6,3.1,Truk Kecil,1
+SHP0657,117.8,2.46,Reguler,Gudang A,Cerah,3,6.6,Truk Kecil,0
+SHP0658,,2.57,Express,Gudang A,Cerah,2,6.5,Truk Kecil,0
+SHP0659,104.3,2.24,Reguler,Gudang C,Badai,2,4.9,Motor,0
+SHP0660,79.2,0.49,Reguler,Gudang A,Cerah,3,8.7,Truk Besar,0
+SHP0661,,5.5,Express,Gudang C,Cerah,4,5.7,Truk Kecil,1
+SHP0662,65.9,1.99,Express,Gudang A,Cerah,4,3.9,Motor,0
+SHP0663,74.8,1.91,Express,Gudang A,Cerah,4,2.4,Truk Besar,0
+SHP0664,218.6,2.22,Express,Gudang A,Cerah,3,6.9,Motor,0
+SHP0665,426.3,2.26,Express,Gudang C,Cerah,4,2.7,Truk Besar,0
+SHP0666,364.8,3.76,Express,,Hujan,4,10.2,Truk Besar,0
+SHP0667,103.7,0.98,Express,Gudang A,Cerah,6,6.7,Motor,0
+SHP0668,114.7,1.29,Reguler,Gudang B,Cerah,4,3.5,Truk Besar,0
+SHP0669,269.5,,Reguler,Gudang A,Cerah,2,2.0,Truk Besar,1
+SHP0670,91.8,3.05,Express,Gudang B,Cerah,1,1.7,Motor,0
+SHP0671,52.7,2.01,Reguler,Gudang A,Badai,6,12.7,Truk Kecil,1
+SHP0672,107.3,1.72,Reguler,Gudang C,,3,0.5,Truk Kecil,0
+SHP0673,133.4,1.39,Reguler,Gudang A,Badai,5,2.7,Motor,0
+SHP0674,58.0,2.59,Reguler,Gudang C,Cerah,2,24.7,Motor,0
+SHP0675,34.1,6.99,Ekonomi,Gudang A,Hujan,2,9.7,Motor,0
+SHP0676,39.1,1.17,Express,Gudang B,Hujan,1,15.2,Truk Kecil,0
+SHP0677,153.3,9.19,Reguler,Gudang A,Cerah,2,7.9,Truk Kecil,0
+SHP0678,60.8,5.34,Reguler,Gudang B,Cerah,1,5.8,Truk Besar,0
+SHP0679,90.8,1.89,Ekonomi,Gudang B,Cerah,2,7.4,Truk Kecil,0
+SHP0680,114.2,5.09,Express,Gudang B,Cerah,1,1.6,Truk Kecil,0
+SHP0681,148.8,0.84,Reguler,Gudang A,Cerah,4,2.8,Truk Kecil,0
+SHP0682,80.0,0.68,Ekonomi,Gudang A,Cerah,1,2.2,Truk Kecil,0
+SHP0683,137.6,0.97,Express,Gudang C,Cerah,1,1.8,Truk Kecil,0
+SHP0684,55.8,1.96,Ekonomi,Gudang A,Cerah,2,23.7,Truk Besar,0
+SHP0685,78.6,2.1,Express,Gudang A,Cerah,1,2.5,Truk Kecil,0
+SHP0686,,1.8,Ekonomi,Gudang A,Cerah,2,10.1,Motor,0
+SHP0687,207.6,2.94,Express,Gudang B,Cerah,2,0.7,Truk Kecil,1
+SHP0688,97.7,0.49,Express,Gudang C,Hujan,3,0.5,Truk Kecil,0
+SHP0689,61.5,4.04,Ekonomi,Gudang A,Cerah,4,5.5,Truk Besar,0
+SHP0690,79.1,0.87,Reguler,Gudang A,Badai,1,8.3,Truk Besar,0
+SHP0691,86.1,1.6,Reguler,Gudang A,Cerah,5,1.8,Truk Kecil,0
+SHP0692,156.9,1.95,Express,Gudang A,Badai,1,4.3,Truk Kecil,0
+SHP0693,35.3,1.08,Reguler,Gudang A,,2,12.8,Motor,0
+SHP0694,50.7,0.91,Ekonomi,,Cerah,2,11.8,Truk Kecil,0
+SHP0695,77.8,1.22,Express,Gudang A,Cerah,2,2.4,Truk Kecil,0
+SHP0696,515.9,2.69,Ekonomi,Gudang C,Badai,1,16.4,Truk Kecil,0
+SHP0697,185.2,4.36,Reguler,Gudang A,Cerah,1,14.3,Truk Kecil,0
+SHP0698,92.5,4.27,Reguler,Gudang B,Hujan,1,10.3,Motor,0
+SHP0699,158.0,1.23,Ekonomi,Gudang A,Hujan,1,1.3,Motor,0
+SHP0700,378.9,1.44,Reguler,Gudang A,Cerah,3,2.9,Truk Besar,1
+SHP0701,85.5,1.3,Ekonomi,Gudang C,Cerah,1,7.2,Truk Besar,0
+SHP0702,78.4,3.9,Reguler,Gudang A,Cerah,4,4.9,Truk Besar,0
+SHP0703,218.7,0.53,Reguler,Gudang A,Cerah,1,5.6,Truk Kecil,1
+SHP0704,137.2,7.32,Reguler,Gudang C,Hujan,7,7.4,Motor,0
+SHP0705,153.9,1.84,Reguler,Gudang A,Cerah,3,6.3,Motor,0
+SHP0706,71.5,1.45,Reguler,Gudang A,Badai,3,9.0,Truk Besar,0
+SHP0707,347.5,,Reguler,Gudang C,Cerah,2,14.7,Truk Besar,0
+SHP0708,302.2,6.21,Ekonomi,Gudang A,Cerah,2,6.4,Motor,0
+SHP0709,143.7,3.58,Ekonomi,Gudang C,Hujan,3,4.0,Truk Kecil,1
+SHP0710,155.2,6.31,Reguler,Gudang A,Cerah,2,5.3,Motor,0
+SHP0711,26.6,3.03,Reguler,Gudang B,Hujan,3,1.8,Truk Besar,1
+SHP0712,150.6,7.27,Reguler,Gudang A,Cerah,1,5.8,Truk Besar,0
+SHP0713,87.7,7.36,Ekonomi,Gudang A,Cerah,1,11.8,Truk Besar,0
+SHP0714,131.9,2.51,Reguler,Gudang C,Cerah,2,0.6,Truk Kecil,0
+SHP0715,155.0,8.6,Express,Gudang C,Cerah,2,0.8,Truk Kecil,0
+SHP0716,79.7,3.1,Reguler,Gudang A,Hujan,2,10.4,Truk Besar,0
+SHP0717,33.2,2.91,Reguler,Gudang B,Cerah,1,3.1,Truk Kecil,0
+SHP0718,126.4,1.3,Reguler,Gudang A,Cerah,4,4.9,Truk Besar,1
+SHP0719,61.4,2.16,Express,Gudang A,Hujan,3,7.4,Motor,1
+SHP0720,80.3,5.06,Reguler,Gudang A,Badai,3,16.4,Truk Kecil,0
+SHP0721,67.2,0.95,Ekonomi,Gudang B,Cerah,4,10.3,Truk Kecil,1
+SHP0722,79.7,4.57,Express,Gudang B,Badai,4,10.4,Truk Kecil,0
+SHP0723,22.2,3.59,Reguler,Gudang B,Cerah,3,8.7,Truk Besar,0
+SHP0724,219.4,3.39,Reguler,Gudang B,Hujan,3,2.6,Truk Kecil,1
+SHP0725,117.3,0.47,Express,Gudang A,Cerah,4,7.3,Truk Besar,0
+SHP0726,204.9,2.5,Express,Gudang A,Cerah,7,14.3,Truk Kecil,0
+SHP0727,360.3,4.57,Reguler,Gudang A,Cerah,1,0.2,Truk Kecil,0
+SHP0728,101.0,1.48,Reguler,Gudang A,,5,0.6,Truk Kecil,0
+SHP0729,30.8,2.92,Reguler,,Cerah,2,8.1,Motor,0
+SHP0730,55.6,0.41,Ekonomi,Gudang A,Hujan,3,1.8,Truk Kecil,0
+SHP0731,45.4,4.65,Reguler,Gudang B,Badai,1,4.2,Truk Besar,0
+SHP0732,71.8,1.6,Ekonomi,Gudang C,Cerah,1,6.6,Truk Kecil,0
+SHP0733,104.8,5.46,Express,Gudang C,Cerah,1,15.7,Truk Besar,0
+SHP0734,27.1,0.62,Express,Gudang B,Hujan,2,5.2,Truk Kecil,0
+SHP0735,124.3,4.73,Reguler,Gudang B,Cerah,3,6.3,Motor,1
+SHP0736,37.3,2.25,Express,Gudang A,Cerah,2,12.8,Truk Besar,0
+SHP0737,120.7,5.19,Reguler,Gudang B,Cerah,6,2.9,Truk Kecil,0
+SHP0738,92.7,1.3,Express,Gudang A,Hujan,2,1.4,Truk Besar,0
+SHP0739,81.1,,Reguler,Gudang B,Badai,2,12.7,Motor,0
+SHP0740,94.9,16.35,Reguler,Gudang A,Badai,2,0.5,Truk Kecil,1
+SHP0741,,1.4,Ekonomi,Gudang C,Hujan,3,1.1,Truk Kecil,1
+SHP0742,66.8,1.55,Reguler,Gudang A,Cerah,4,1.7,Truk Besar,1
+SHP0743,33.3,2.18,Ekonomi,Gudang B,Badai,2,9.0,Motor,0
+SHP0744,97.6,1.2,Ekonomi,Gudang C,Hujan,3,9.3,Truk Besar,1
+SHP0745,330.2,7.05,Express,Gudang A,Cerah,4,7.8,Truk Kecil,0
+SHP0746,360.4,10.81,Reguler,Gudang C,Badai,5,11.0,Motor,1
+SHP0747,234.9,1.55,Ekonomi,Gudang B,Cerah,1,2.7,Motor,0
+SHP0748,157.4,0.68,Express,Gudang B,Hujan,2,4.4,Truk Besar,0
+SHP0749,64.1,6.94,Reguler,Gudang A,Hujan,3,3.2,Truk Kecil,0
+SHP0750,254.1,6.6,Ekonomi,,Badai,2,5.4,Truk Besar,0
+SHP0751,95.9,5.25,Reguler,Gudang A,Hujan,4,5.3,Truk Kecil,0
+SHP0752,95.1,6.86,Reguler,Gudang A,Badai,3,1.8,Motor,1
+SHP0753,82.3,1.36,Reguler,Gudang B,Cerah,1,6.8,Truk Kecil,0
+SHP0754,105.6,2.38,Reguler,Gudang B,Cerah,5,8.1,Truk Kecil,0
+SHP0755,75.0,0.9,Express,Gudang B,Cerah,3,8.8,Truk Kecil,0
+SHP0756,94.2,0.87,Ekonomi,Gudang A,Cerah,2,4.6,Truk Besar,1
+SHP0757,49.2,5.96,Reguler,Gudang A,Cerah,1,6.2,Truk Besar,0
+SHP0758,78.0,1.59,Reguler,Gudang B,Cerah,2,4.1,Motor,0
+SHP0759,438.1,16.84,Express,Gudang C,Cerah,1,0.8,Truk Kecil,1
+SHP0760,95.1,2.88,Reguler,Gudang A,Cerah,1,11.8,Truk Besar,0
+SHP0761,85.2,1.63,Reguler,Gudang A,Cerah,1,12.0,Truk Besar,0
+SHP0762,140.6,5.15,Ekonomi,Gudang A,Hujan,4,2.3,Truk Besar,1
+SHP0763,157.6,11.48,Ekonomi,Gudang C,Cerah,4,4.2,Motor,1
+SHP0764,48.2,4.01,Ekonomi,Gudang A,Hujan,1,6.3,Truk Besar,0
+SHP0765,87.0,1.03,Ekonomi,Gudang C,Hujan,4,7.3,Truk Kecil,0
+SHP0766,180.7,3.66,Reguler,Gudang B,Cerah,2,5.8,Truk Kecil,0
+SHP0767,118.6,8.17,Reguler,Gudang A,Cerah,2,5.2,Truk Kecil,0
+SHP0768,107.7,,Express,Gudang B,Cerah,4,6.4,Motor,0
+SHP0769,273.2,,Ekonomi,Gudang A,Cerah,3,1.3,Truk Besar,1
+SHP0770,64.0,6.13,Reguler,Gudang B,Cerah,1,6.3,Motor,0
+SHP0771,105.0,3.04,Reguler,Gudang A,Cerah,2,4.5,Truk Kecil,0
+SHP0772,70.9,1.13,Reguler,Gudang C,Cerah,5,18.6,Truk Besar,1
+SHP0773,262.1,2.01,Reguler,,Cerah,3,15.7,Truk Kecil,1
+SHP0774,28.0,1.49,Reguler,Gudang C,Cerah,1,7.2,Truk Besar,0
+SHP0775,,3.45,Reguler,Gudang B,Hujan,2,3.9,Truk Besar,0
+SHP0776,,2.97,Reguler,Gudang A,Cerah,2,9.4,Truk Kecil,0
+SHP0777,153.1,6.82,Reguler,Gudang C,Cerah,4,2.4,Truk Kecil,1
+SHP0778,147.5,4.8,Express,Gudang A,Cerah,3,13.3,Truk Kecil,0
+SHP0779,246.4,0.78,Reguler,Gudang C,Cerah,4,4.2,Truk Kecil,0
+SHP0780,35.8,3.76,Express,Gudang C,Cerah,2,5.7,Truk Kecil,0
+SHP0781,162.0,5.57,Express,Gudang C,Cerah,5,2.3,Motor,1
+SHP0782,82.2,3.91,Ekonomi,Gudang B,Cerah,5,2.8,Truk Kecil,1
+SHP0783,64.5,6.2,Reguler,Gudang B,Cerah,1,16.5,Truk Kecil,0
+SHP0784,141.3,1.75,Ekonomi,Gudang C,Hujan,4,7.9,Truk Kecil,1
+SHP0785,54.7,1.27,Reguler,Gudang A,Cerah,2,4.2,Truk Kecil,0
+SHP0786,25.8,5.72,Express,Gudang C,Hujan,2,10.8,Truk Kecil,0
+SHP0787,78.2,1.16,Ekonomi,Gudang B,Cerah,1,4.6,Motor,0
+SHP0788,37.6,0.48,Reguler,Gudang C,,1,6.4,Motor,0
+SHP0789,65.2,6.17,Reguler,Gudang A,Cerah,1,6.9,Motor,0
+SHP0790,,1.52,Express,Gudang B,Cerah,4,2.9,Truk Kecil,0
+SHP0791,121.9,2.13,Reguler,Gudang A,Cerah,1,5.3,Truk Besar,0
+SHP0792,279.1,0.89,Reguler,Gudang A,Cerah,3,9.7,Truk Kecil,0
+SHP0793,,0.94,Reguler,Gudang A,Hujan,5,7.3,Truk Kecil,0
+SHP0794,36.7,1.08,Reguler,Gudang B,Cerah,3,1.4,Truk Kecil,0
+SHP0795,60.9,2.04,Express,Gudang A,Cerah,3,4.1,Motor,0
+SHP0796,54.7,3.65,Ekonomi,Gudang C,Cerah,2,22.2,Motor,0
+SHP0797,45.1,0.43,Ekonomi,Gudang A,Hujan,2,2.3,Motor,1
+SHP0798,132.0,4.96,Reguler,Gudang A,Hujan,2,3.1,Truk Kecil,1
+SHP0799,,1.06,Reguler,,Cerah,2,5.6,Truk Kecil,0
+SHP0800,27.5,1.16,Reguler,Gudang A,Cerah,4,1.6,Motor,0
+SHP0801,156.5,4.68,Reguler,Gudang A,Hujan,4,0.8,Truk Besar,0
+SHP0802,92.5,2.56,Reguler,Gudang B,Hujan,1,12.8,Motor,0
+SHP0803,125.5,0.8,Ekonomi,Gudang A,Cerah,4,1.1,Truk Kecil,1
+SHP0804,106.6,11.89,Express,Gudang C,Hujan,3,11.1,Truk Kecil,1
+SHP0805,150.0,1.37,Express,Gudang A,Hujan,1,6.2,Motor,0
+SHP0806,102.0,,Express,Gudang C,Cerah,1,6.8,Truk Kecil,0
+SHP0807,222.2,3.19,Express,Gudang B,Cerah,2,17.5,Truk Kecil,0
+SHP0808,131.1,8.41,Express,Gudang C,Hujan,1,2.0,Truk Kecil,0
+SHP0809,128.4,1.89,Ekonomi,Gudang A,Cerah,4,1.2,Truk Kecil,0
+SHP0810,129.9,6.09,Ekonomi,Gudang C,Cerah,5,11.2,Truk Kecil,1
+SHP0811,38.6,1.5,Ekonomi,Gudang A,Cerah,1,11.4,Motor,0
+SHP0812,89.4,6.67,Ekonomi,Gudang A,Badai,1,7.1,Motor,1
+SHP0813,84.1,1.48,Reguler,Gudang B,Cerah,1,2.6,Truk Besar,0
+SHP0814,113.9,2.03,Reguler,Gudang B,Cerah,2,1.7,Motor,0
+SHP0815,41.1,12.39,Ekonomi,Gudang B,Cerah,1,4.4,Truk Kecil,0
+SHP0816,287.8,3.5,Reguler,Gudang B,Badai,3,7.1,Truk Besar,1
+SHP0817,106.5,2.97,Express,Gudang A,Cerah,3,1.8,Motor,0
+SHP0818,45.3,16.34,Reguler,Gudang A,Hujan,1,11.0,Truk Besar,0
+SHP0819,32.8,3.63,Reguler,Gudang B,Cerah,1,3.1,Truk Kecil,0
+SHP0820,82.9,1.41,Reguler,Gudang B,Cerah,2,4.1,Truk Kecil,0
+SHP0821,93.9,4.89,Reguler,Gudang B,Cerah,1,11.0,Motor,0
+SHP0822,62.4,1.06,Reguler,Gudang B,Hujan,4,3.7,Truk Kecil,0
+SHP0823,105.6,6.7,Reguler,,Cerah,1,10.6,Truk Besar,0
+SHP0824,65.6,7.13,Ekonomi,Gudang A,Hujan,3,6.3,Motor,0
+SHP0825,142.4,1.72,Reguler,Gudang C,Cerah,3,2.8,Motor,0
+SHP0826,62.1,1.64,Reguler,Gudang A,Cerah,4,3.1,Truk Kecil,1
+SHP0827,97.0,3.13,Ekonomi,Gudang B,Cerah,4,7.5,Truk Besar,0
+SHP0828,188.0,2.75,Express,Gudang C,Cerah,1,8.9,Truk Kecil,0
+SHP0829,529.3,1.24,Reguler,Gudang A,Cerah,2,9.1,Truk Kecil,0
+SHP0830,51.7,4.28,Reguler,Gudang B,Cerah,4,12.2,Truk Besar,0
+SHP0831,73.6,0.53,Express,Gudang A,Cerah,2,8.8,Truk Kecil,0
+SHP0832,57.6,1.92,Reguler,Gudang A,Cerah,2,8.0,Truk Besar,0
+SHP0833,165.6,1.97,Reguler,Gudang A,Hujan,6,4.4,Truk Kecil,0
+SHP0834,47.2,2.18,Express,Gudang B,Cerah,3,5.2,Truk Kecil,0
+SHP0835,72.6,3.48,Reguler,Gudang A,Cerah,1,2.1,Truk Kecil,0
+SHP0836,97.6,1.02,Reguler,Gudang C,Hujan,3,3.4,Truk Kecil,1
+SHP0837,52.7,4.35,Express,Gudang A,Hujan,2,5.3,Truk Besar,0
+SHP0838,53.4,2.35,Express,Gudang A,Cerah,3,4.0,Motor,0
+SHP0839,73.0,1.62,Reguler,Gudang A,Cerah,1,0.8,Truk Kecil,0
+SHP0840,25.4,0.91,Reguler,Gudang A,Cerah,2,1.8,Motor,0
+SHP0841,38.9,1.05,Reguler,Gudang A,Cerah,6,13.6,Truk Besar,0
+SHP0842,76.1,,Ekonomi,Gudang A,Hujan,3,1.6,Truk Kecil,0
+SHP0843,109.5,1.26,Reguler,Gudang A,Cerah,2,12.1,Truk Kecil,0
+SHP0844,88.2,2.86,Reguler,Gudang A,Cerah,1,6.8,Truk Kecil,0
+SHP0845,31.4,6.36,Reguler,Gudang B,Cerah,1,8.1,Truk Besar,0
+SHP0846,73.6,6.21,Express,Gudang A,Hujan,5,8.3,Motor,0
+SHP0847,167.2,9.47,Ekonomi,Gudang B,Cerah,2,3.7,Motor,1
+SHP0848,142.8,2.14,Reguler,Gudang A,Hujan,1,2.7,Truk Besar,1
+SHP0849,94.5,1.14,Ekonomi,Gudang A,Hujan,2,3.5,Truk Kecil,0
+SHP0850,55.9,6.15,Express,Gudang A,Cerah,2,8.7,Truk Kecil,0
+SHP0851,,3.48,Reguler,,Cerah,3,2.0,Truk Besar,0
+SHP0852,,6.68,Ekonomi,Gudang C,,2,5.5,Motor,1
+SHP0853,46.5,2.74,Reguler,Gudang B,Cerah,3,6.5,Motor,0
+SHP0854,59.1,7.07,Ekonomi,Gudang A,Cerah,6,7.7,Truk Besar,0
+SHP0855,255.0,5.35,Reguler,Gudang A,Cerah,2,7.1,Truk Besar,0
+SHP0856,114.8,4.82,Reguler,Gudang C,Hujan,2,1.5,Truk Kecil,0
+SHP0857,211.3,4.07,Reguler,Gudang B,Cerah,2,16.5,Truk Kecil,0
+SHP0858,72.9,3.74,Ekonomi,Gudang B,Cerah,2,3.2,Truk Besar,0
+SHP0859,183.1,3.28,Ekonomi,Gudang C,Cerah,6,8.6,Motor,1
+SHP0860,67.3,3.26,Reguler,Gudang A,Hujan,3,4.9,Truk Kecil,0
+SHP0861,89.8,6.0,Reguler,Gudang B,Cerah,3,4.6,Motor,0
+SHP0862,500.8,1.8,Reguler,Gudang A,Cerah,1,3.3,Truk Kecil,0
+SHP0863,163.8,10.9,Reguler,Gudang B,Cerah,2,13.8,Motor,0
+SHP0864,71.8,2.5,Ekonomi,Gudang A,Hujan,3,4.0,Truk Kecil,0
+SHP0865,94.1,5.98,Express,Gudang B,Hujan,2,1.7,Truk Kecil,0
+SHP0866,123.0,2.53,Reguler,Gudang A,Cerah,2,1.6,Truk Besar,0
+SHP0867,218.5,2.23,Reguler,Gudang A,Cerah,1,3.2,Truk Kecil,0
+SHP0868,72.4,13.82,Ekonomi,Gudang B,Cerah,2,10.7,Truk Kecil,1
+SHP0869,32.1,2.12,Reguler,Gudang C,Badai,2,4.0,Motor,0
+SHP0870,82.9,0.98,Ekonomi,Gudang A,Cerah,4,5.6,Truk Kecil,0
+SHP0871,100.5,1.54,Express,Gudang A,Cerah,1,11.0,Motor,0
+SHP0872,106.8,2.11,Reguler,Gudang A,Badai,1,9.3,Truk Besar,0
+SHP0873,234.1,15.24,Express,Gudang B,Cerah,3,9.8,Motor,0
+SHP0874,122.2,3.21,Reguler,,Cerah,4,8.3,Truk Kecil,0
+SHP0875,168.7,5.74,Reguler,Gudang A,Hujan,3,5.5,Truk Besar,1
+SHP0876,48.6,1.22,Reguler,Gudang A,Badai,4,6.3,Truk Besar,0
+SHP0877,174.9,3.6,Reguler,Gudang A,Cerah,5,7.6,Truk Besar,1
+SHP0878,388.6,4.65,Reguler,Gudang C,Cerah,4,6.3,Motor,1
+SHP0879,164.4,11.49,Reguler,Gudang A,Cerah,2,5.8,Truk Besar,1
+SHP0880,117.3,1.56,Ekonomi,Gudang A,Cerah,5,3.6,Truk Kecil,0
+SHP0881,110.0,4.41,Reguler,Gudang B,Cerah,3,2.5,Truk Kecil,1
+SHP0882,317.9,3.46,Reguler,Gudang C,Cerah,1,4.4,Truk Besar,0
+SHP0883,,1.2,Ekonomi,Gudang B,Hujan,1,2.8,Motor,0
+SHP0884,92.6,2.68,Ekonomi,Gudang A,Cerah,4,1.3,Truk Besar,0
+SHP0885,134.2,2.2,Ekonomi,Gudang A,Hujan,1,10.0,Truk Besar,0
+SHP0886,161.4,0.42,Express,Gudang B,Cerah,2,2.2,Truk Kecil,0
+SHP0887,,4.39,Express,Gudang C,Cerah,3,9.8,Motor,0
+SHP0888,121.5,4.19,Express,Gudang B,Cerah,3,8.1,Truk Besar,0
+SHP0889,83.0,1.91,Express,Gudang A,Cerah,3,5.3,Motor,0
+SHP0890,107.6,0.93,Reguler,Gudang B,Cerah,4,14.5,Truk Kecil,0
+SHP0891,91.3,8.88,Reguler,,Cerah,2,1.5,Truk Besar,0
+SHP0892,47.4,3.36,Reguler,Gudang B,,3,5.6,Truk Besar,0
+SHP0893,98.1,6.13,Reguler,Gudang B,Cerah,2,12.9,Truk Kecil,0
+SHP0894,175.9,8.4,Reguler,Gudang C,Cerah,2,6.7,Truk Kecil,1
+SHP0895,53.1,1.79,Ekonomi,Gudang C,Cerah,1,2.8,Truk Besar,0
+SHP0896,85.1,5.21,Express,Gudang C,Cerah,1,1.6,Truk Kecil,0
+SHP0897,153.3,2.24,Reguler,Gudang B,Hujan,1,5.7,Motor,0
+SHP0898,49.6,2.59,Ekonomi,Gudang A,Badai,3,1.4,Truk Kecil,1
+SHP0899,112.0,2.54,Reguler,Gudang A,Cerah,3,9.2,Truk Kecil,0
+SHP0900,49.9,2.72,Ekonomi,Gudang A,Hujan,4,8.1,Truk Besar,1
+SHP0901,208.0,6.63,Express,Gudang B,Hujan,3,0.4,Truk Kecil,1
+SHP0902,447.3,3.0,Express,Gudang B,,1,3.5,Motor,0
+SHP0903,370.4,2.4,Reguler,Gudang C,Cerah,5,12.9,Truk Besar,0
+SHP0904,86.3,2.18,Ekonomi,Gudang C,Badai,3,8.8,Truk Kecil,1
+SHP0905,161.0,3.57,Reguler,Gudang A,Cerah,1,2.1,Motor,0
+SHP0906,107.6,1.33,Reguler,Gudang A,Cerah,1,1.7,Truk Kecil,1
+SHP0907,106.3,1.82,Reguler,Gudang A,Hujan,1,1.8,Motor,0
+SHP0908,272.1,2.61,Reguler,Gudang B,Hujan,4,2.6,Motor,1
+SHP0909,42.2,1.73,Reguler,Gudang C,Badai,3,7.4,Truk Kecil,0
+SHP0910,197.5,2.47,Reguler,Gudang B,Cerah,3,6.3,Motor,1
+SHP0911,96.4,1.67,Reguler,Gudang A,Cerah,1,13.3,Truk Kecil,0
+SHP0912,248.5,13.51,Ekonomi,Gudang A,Cerah,3,7.2,Motor,1
+SHP0913,112.4,7.87,Express,Gudang C,Cerah,3,10.6,Truk Kecil,0
+SHP0914,64.2,3.9,Reguler,Gudang C,Hujan,1,4.5,Truk Besar,0
+SHP0915,,2.6,Express,Gudang B,Badai,3,3.6,Truk Kecil,0
+SHP0916,160.5,15.68,Reguler,Gudang A,Cerah,2,2.8,Truk Besar,1
+SHP0917,101.8,3.52,Express,Gudang A,Cerah,3,1.7,Motor,0
+SHP0918,136.6,2.54,Express,Gudang B,Cerah,3,16.7,Truk Besar,0
+SHP0919,70.9,3.46,Ekonomi,Gudang C,Cerah,2,2.4,Motor,0
+SHP0920,24.9,3.47,Reguler,Gudang A,,2,10.9,Truk Besar,0
+SHP0921,178.6,8.4,Ekonomi,Gudang A,Badai,5,3.7,Truk Besar,1
+SHP0922,156.7,2.68,Reguler,Gudang A,Cerah,1,7.6,Truk Kecil,0
+SHP0923,109.5,14.58,Reguler,,Hujan,3,8.1,Motor,0
+SHP0924,104.0,1.34,Reguler,Gudang A,Badai,3,12.5,Truk Besar,0
+SHP0925,195.1,4.74,Reguler,Gudang C,Cerah,5,3.1,Truk Besar,0
+SHP0926,73.9,1.22,Ekonomi,Gudang B,Badai,3,6.1,Truk Kecil,1
+SHP0927,62.9,11.63,Reguler,Gudang B,Hujan,1,3.8,Truk Besar,0
+SHP0928,88.0,2.09,Reguler,Gudang A,Hujan,4,8.2,Truk Kecil,0
+SHP0929,215.5,2.59,Express,Gudang A,Cerah,1,11.6,Truk Besar,0
+SHP0930,40.4,5.69,Reguler,Gudang B,Cerah,6,2.4,Motor,0
+SHP0931,215.9,7.42,Ekonomi,Gudang B,Cerah,2,9.3,Truk Kecil,0
+SHP0932,65.7,1.12,Reguler,Gudang A,Badai,1,4.0,Truk Kecil,1
+SHP0933,48.6,2.06,Ekonomi,Gudang B,Hujan,5,1.1,Motor,1
+SHP0934,225.7,0.89,Ekonomi,Gudang C,Cerah,4,2.4,Truk Kecil,1
+SHP0935,93.4,3.03,Reguler,Gudang A,Cerah,2,7.3,Truk Besar,0
+SHP0936,42.7,2.51,Reguler,Gudang C,Cerah,1,6.0,Motor,0
+SHP0937,78.8,2.06,Reguler,Gudang A,,4,2.7,Truk Kecil,0
+SHP0938,182.2,1.57,Reguler,Gudang A,Cerah,3,3.9,Truk Kecil,0
+SHP0939,215.9,2.0,Reguler,Gudang C,Badai,1,5.6,Motor,0
+SHP0940,75.4,1.5,Ekonomi,Gudang C,Hujan,1,9.3,Motor,0
+SHP0941,129.6,4.15,Reguler,,Cerah,1,2.2,Truk Kecil,0
+SHP0942,158.2,9.14,Express,Gudang B,Cerah,3,2.0,Truk Kecil,0
+SHP0943,65.4,0.58,Express,Gudang B,Cerah,2,10.5,Truk Kecil,0
+SHP0944,125.3,2.48,Reguler,Gudang A,Badai,3,4.2,Truk Kecil,0
+SHP0945,97.4,1.95,Reguler,Gudang B,Cerah,2,2.0,Motor,0
+SHP0946,70.2,4.03,Ekonomi,Gudang B,Cerah,1,11.5,Truk Kecil,0
+SHP0947,72.2,1.27,Reguler,Gudang A,Cerah,2,6.9,Truk Besar,0
+SHP0948,103.9,,Reguler,Gudang B,Cerah,1,3.0,Truk Kecil,0
+SHP0949,101.4,1.18,Reguler,,Cerah,4,4.9,Truk Kecil,0
+SHP0950,68.9,,Express,Gudang B,Cerah,1,5.5,Truk Kecil,0
+SHP0951,75.4,2.94,Reguler,Gudang B,Cerah,2,2.1,Truk Kecil,0
+SHP0952,205.1,2.39,Reguler,Gudang B,Cerah,3,2.5,Motor,1
+SHP0953,114.3,3.66,Express,Gudang A,Badai,4,13.2,Truk Kecil,0
+SHP0954,176.9,2.23,Express,Gudang A,Badai,3,6.6,Truk Kecil,0
+SHP0955,217.3,0.78,Express,Gudang A,Cerah,2,5.8,Motor,0
+SHP0956,,4.38,Reguler,Gudang B,Cerah,3,5.8,Truk Kecil,0
+SHP0957,435.3,3.42,Reguler,Gudang A,,2,4.2,Truk Besar,1
+SHP0958,,2.4,Reguler,Gudang C,Cerah,3,5.2,Motor,0
+SHP0959,168.3,5.98,Reguler,Gudang C,Cerah,3,10.3,Truk Besar,1
+SHP0960,80.9,7.21,Express,Gudang A,Cerah,2,4.0,Truk Kecil,0
+SHP0961,332.4,1.13,Reguler,Gudang A,Cerah,3,8.2,Truk Besar,0
+SHP0962,300.5,1.46,Ekonomi,Gudang A,Cerah,3,0.9,Truk Kecil,0
+SHP0963,,9.37,Reguler,Gudang B,Hujan,3,5.0,Truk Besar,1
+SHP0964,53.0,8.46,Ekonomi,Gudang C,Cerah,2,8.5,Truk Besar,0
+SHP0965,153.2,1.51,Express,Gudang B,Cerah,3,6.3,Motor,0
+SHP0966,166.2,1.06,Ekonomi,Gudang A,Cerah,2,2.8,Motor,1
+SHP0967,160.6,1.63,Ekonomi,Gudang B,Cerah,2,7.5,Truk Kecil,0
+SHP0968,95.0,1.82,Reguler,Gudang A,Badai,1,13.9,Truk Kecil,1
+SHP0969,133.7,0.77,Ekonomi,Gudang B,Cerah,1,0.4,Truk Kecil,0
+SHP0970,152.1,2.79,Reguler,Gudang A,Cerah,4,5.9,Truk Kecil,0
+SHP0971,94.6,0.98,Express,Gudang B,,2,5.6,Truk Besar,0
+SHP0972,194.0,1.03,Ekonomi,Gudang B,Cerah,1,6.0,Truk Kecil,0
+SHP0973,22.9,5.66,Express,Gudang B,Hujan,3,2.0,Truk Kecil,0
+SHP0974,150.2,1.57,Express,Gudang B,,3,12.3,Motor,0
+SHP0975,50.8,2.57,Reguler,Gudang B,Cerah,2,2.1,Truk Kecil,0
+SHP0976,185.5,,Express,Gudang B,Hujan,1,5.0,Truk Kecil,0
+SHP0977,85.7,5.21,Reguler,Gudang A,Cerah,1,8.2,Truk Besar,0
+SHP0978,55.8,2.08,Reguler,Gudang B,Hujan,3,9.2,Motor,0
+SHP0979,126.9,2.82,Reguler,Gudang B,Cerah,2,13.9,Truk Kecil,0
+SHP0980,55.0,1.4,Ekonomi,Gudang B,Cerah,1,2.1,Truk Besar,1
+SHP0981,55.0,11.0,Express,Gudang A,Hujan,7,2.9,Truk Kecil,1
+SHP0982,35.9,4.57,Express,Gudang A,Cerah,3,8.9,Truk Besar,0
+SHP0983,97.8,1.12,Reguler,Gudang C,Cerah,2,7.7,Truk Kecil,1
+SHP0984,137.4,2.73,Reguler,Gudang C,Cerah,3,4.9,Motor,0
+SHP0985,193.4,4.81,Ekonomi,Gudang C,Hujan,3,5.0,Motor,1
+SHP0986,90.7,3.99,Reguler,Gudang B,Cerah,5,4.6,Truk Kecil,1
+SHP0987,196.6,11.74,Ekonomi,Gudang C,Cerah,2,4.2,Truk Kecil,0
+SHP0988,100.7,8.15,Reguler,Gudang C,Hujan,3,1.1,Truk Kecil,0
+SHP0989,93.6,1.77,Reguler,Gudang B,Hujan,2,12.0,Truk Besar,0
+SHP0990,144.4,2.53,Reguler,Gudang C,Hujan,1,1.3,Truk Kecil,0
+SHP0991,197.9,0.98,Reguler,Gudang C,Badai,2,7.2,Motor,1
+SHP0992,79.7,3.32,Reguler,Gudang A,Cerah,1,3.0,Truk Kecil,0
+SHP0993,84.9,3.07,Reguler,Gudang A,Hujan,5,11.5,Truk Kecil,1
+SHP0994,89.6,23.64,Express,Gudang A,Cerah,1,2.7,Truk Besar,0
+SHP0995,105.0,2.94,Reguler,Gudang B,Cerah,6,2.7,Truk Kecil,1
+SHP0996,55.4,0.51,Reguler,Gudang B,Cerah,1,9.6,Motor,0
+SHP0997,194.1,1.59,Reguler,Gudang B,Cerah,5,2.1,Truk Kecil,0
+SHP0998,76.7,2.97,Reguler,Gudang C,Cerah,2,8.2,Motor,0
+SHP0999,134.4,1.0,Reguler,Gudang C,Hujan,2,3.5,Motor,0
+SHP1000,58.2,1.36,Reguler,,,4,4.8,Truk Besar,0
