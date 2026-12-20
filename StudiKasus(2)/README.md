@@ -6,7 +6,7 @@ Memprediksi pelanggan layanan internet yang berpotensi berhenti berlangganan
 - **Jenis task:** klasifikasi biner (supervised)
 - **Target:** `churn` — `0` = tidak churn, `1` = churn (proporsi ±69% : 31%, tidak seimbang)
 - **Dataset:** `Data/studi_kasus_02_customer_churn_dataset.csv` — 800 baris sintetis, 10 kolom
-- **Status:** 🚧 Misi 1 dari 5 (cross-validation)
+- **Status:** ✅ selesai (Misi 1–5)
 
 ## Isi folder
 
@@ -16,7 +16,7 @@ Memprediksi pelanggan layanan internet yang berpotensi berhenti berlangganan
 | `Data/churn_clean.csv` | Hasil preprocessing yang **leaky** — jangan dipakai untuk modeling |
 | `Notebooks/EDA.ipynb` | Eksplorasi data |
 | `Notebooks/PreProcessing.ipynb` | Preprocessing versi **keliru** (sengaja disimpan) |
-| `Notebooks/Modeling.ipynb` | Split → imputasi → encoding manual, lalu Misi 1: Pipeline + CV |
+| `Notebooks/Modeling.ipynb` | Split → imputasi → encoding manual, lalu Misi 1: Pipeline + CV; Misi 2–5: tuning, Random Forest, threshold, evaluasi akhir |
 | `Hubungan.md` | Catatan cara memeriksa hubungan antar variabel saat EDA |
 | `studi_kasus_02_evaluasi_optimasi_model.md` | Panduan 5 misi |
 

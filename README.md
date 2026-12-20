@@ -12,7 +12,7 @@ yang menjelaskan kasusnya. Catatan teori pribadi tidak disertakan di repo ini.
 | # | Studi kasus | Yang dipelajari | Status |
 |---|---|---|---|
 | 1 | [Customer churn](StudiKasus(1)/README.md) | Decision Tree, confusion matrix, metrik, threshold, `max_depth` | ✅ selesai |
-| 2 | [Customer churn — evaluasi & optimasi](StudiKasus(2)/README.md) | Cross-validation, tuning, Random Forest | 🚧 dikerjakan (Misi 1) |
+| 2 | [Customer churn — evaluasi & optimasi](StudiKasus(2)/README.md) | Cross-validation, tuning, Random Forest, threshold | ✅ selesai |
 
 ## ⚠️ Kesalahan yang sengaja disimpan
 
