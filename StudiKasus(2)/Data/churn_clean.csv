@@ -1,0 +1,801 @@
+tenure_months,monthly_charges,contract_type,internet_service,support_calls_3m,payment_method,autopay,senior_customer,churn
+7,92.14,Bulanan,DSL,2.0,Kartu Kredit,Tidak,Tidak,1
+56,103.54,2 Tahun,DSL,0.0,Debit Otomatis,Tidak,Tidak,0
+48,102.14,1 Tahun,DSL,1.0,Transfer Bank,Tidak,Tidak,0
+32,119.58,Bulanan,DSL,1.0,Kartu Kredit,Tidak,Tidak,0
+32,170.27,2 Tahun,Fiber,0.0,Debit Otomatis,Tidak,Tidak,0
+62,125.81,2 Tahun,Fiber,1.0,Debit Otomatis,Ya,Tidak,0
+7,100.25,Bulanan,Tidak Di Ketahui,0.0,Kartu Kredit,Ya,Ya,0
+51,76.35,2 Tahun,DSL,1.0,E-Wallet,Ya,Ya,0
+15,140.86,Bulanan,Fiber,2.0,Transfer Bank,Ya,Ya,1
+7,152.08,2 Tahun,Fiber,1.0,Transfer Bank,Tidak,Ya,1
+38,25.0,1 Tahun,Tidak Di Ketahui,1.0,Kartu Kredit,Tidak,Tidak,0
+71,148.05,1 Tahun,DSL,0.0,Debit Otomatis,Tidak,Tidak,0
+53,107.46,Bulanan,DSL,2.0,E-Wallet,Ya,Tidak,0
+55,131.89,2 Tahun,Fiber,3.0,Tidak Di Ketahui,Ya,Tidak,0
+52,101.94,Bulanan,Tidak Di Ketahui,2.0,Kartu Kredit,Ya,Ya,1
+57,87.36,Bulanan,DSL,2.0,Transfer Bank,Ya,Tidak,0
+37,147.92,Bulanan,Fiber,1.0,Kartu Kredit,Ya,Tidak,0
+10,84.28,1 Tahun,DSL,3.0,Transfer Bank,Ya,Ya,0
+61,131.34,Bulanan,DSL,1.0,Transfer Bank,Ya,Tidak,1
+33,142.69,2 Tahun,Fiber,2.0,E-Wallet,Tidak,Tidak,0
+37,148.29,1 Tahun,Fiber,0.0,Transfer Bank,Ya,Tidak,0
+27,171.48,Bulanan,Fiber,1.0,Transfer Bank,Ya,Tidak,0
+14,57.87,Bulanan,Tidak Di Ketahui,4.0,E-Wallet,Tidak,Tidak,0
+67,93.8,Bulanan,DSL,2.0,Kartu Kredit,Ya,Tidak,0
+57,169.43,1 Tahun,Fiber,4.0,Kartu Kredit,Tidak,Ya,1
+47,100.85,2 Tahun,Tidak Ada,0.0,Transfer Bank,Tidak,Tidak,0
+29,151.98,Bulanan,Fiber,1.0,Transfer Bank,Ya,Tidak,1
+60,144.78,2 Tahun,Fiber,1.0,Kartu Kredit,Tidak,Ya,0
+40,48.75,Bulanan,Tidak Di Ketahui,2.0,Tidak Di Ketahui,Tidak,Tidak,0
+32,173.83,2 Tahun,Fiber,2.0,Kartu Kredit,Tidak,Tidak,1
+33,131.82,2 Tahun,Fiber,0.0,E-Wallet,Tidak,Tidak,0
+17,88.88,1 Tahun,DSL,0.0,E-Wallet,Tidak,Ya,0
+7,111.18,1 Tahun,Fiber,2.0,Kartu Kredit,Tidak,Tidak,1
+40,68.95,2 Tahun,DSL,0.0,Kartu Kredit,Ya,Ya,0
+64,133.61,Bulanan,Fiber,1.0,Kartu Kredit,Tidak,Ya,0
+5,144.78,Bulanan,Fiber,1.0,Transfer Bank,Tidak,Ya,1
+62,183.92,Bulanan,Fiber,1.0,E-Wallet,Tidak,Tidak,0
+60,156.79,Bulanan,Fiber,3.0,E-Wallet,Tidak,Tidak,1
+20,124.93,1 Tahun,Fiber,0.0,Kartu Kredit,Ya,Tidak,0
+46,128.98,1 Tahun,Fiber,0.0,Kartu Kredit,Tidak,Tidak,0
+12,75.24,2 Tahun,Tidak Ada,2.0,Kartu Kredit,Tidak,Tidak,0
+55,169.79,Bulanan,Fiber,0.0,E-Wallet,Ya,Tidak,0
+51,145.62,1 Tahun,Fiber,1.0,Debit Otomatis,Ya,Tidak,0
+26,135.26,Bulanan,Fiber,1.0,Transfer Bank,Ya,Tidak,1
+5,144.78,Bulanan,Fiber,2.0,Kartu Kredit,Ya,Ya,1
+70,123.15,1 Tahun,Fiber,1.0,Transfer Bank,Ya,Tidak,0
+33,103.62,2 Tahun,DSL,3.0,Kartu Kredit,Ya,Tidak,0
+65,195.0,1 Tahun,Fiber,2.0,Transfer Bank,Ya,Tidak,1
+49,49.52,Bulanan,Tidak Ada,2.0,Kartu Kredit,Tidak,Tidak,0
+57,27.94,1 Tahun,Tidak Ada,2.0,Kartu Kredit,Tidak,Tidak,0
+55,154.03,Bulanan,Fiber,4.0,Kartu Kredit,Tidak,Tidak,1
+15,134.66,2 Tahun,Fiber,1.0,Kartu Kredit,Tidak,Tidak,1
+27,114.33,1 Tahun,Fiber,2.0,Debit Otomatis,Tidak,Tidak,0
+34,110.42,Bulanan,DSL,3.0,Debit Otomatis,Tidak,Tidak,0
+36,169.59,Bulanan,Fiber,2.0,Transfer Bank,Tidak,Ya,1
+4,88.16,Bulanan,DSL,3.0,Kartu Kredit,Ya,Tidak,0
+40,86.7,2 Tahun,DSL,1.0,Debit Otomatis,Tidak,Ya,1
+12,73.85,Bulanan,DSL,0.0,E-Wallet,Ya,Tidak,0
+54,91.7,1 Tahun,DSL,1.0,Transfer Bank,Ya,Tidak,0
+50,32.63,1 Tahun,Tidak Di Ketahui,1.0,E-Wallet,Ya,Ya,0
+67,122.76,1 Tahun,Fiber,2.0,Transfer Bank,Tidak,Ya,0
+54,186.63,Bulanan,Fiber,1.0,Transfer Bank,Tidak,Tidak,1
+27,155.26,2 Tahun,Fiber,1.0,E-Wallet,Ya,Ya,1
+70,57.59,Bulanan,Tidak Ada,1.0,E-Wallet,Tidak,Tidak,0
+30,114.43,1 Tahun,DSL,1.0,Debit Otomatis,Ya,Tidak,0
+24,111.96,1 Tahun,DSL,1.0,Kartu Kredit,Tidak,Tidak,0
+66,135.91,1 Tahun,Fiber,1.0,Debit Otomatis,Tidak,Ya,0
+27,47.66,2 Tahun,Tidak Ada,2.0,Kartu Kredit,Tidak,Tidak,0
+6,89.08,Bulanan,DSL,1.0,E-Wallet,Tidak,Tidak,0
+34,104.65,Bulanan,DSL,1.0,Transfer Bank,Ya,Ya,0
+58,52.52,Bulanan,Tidak Ada,4.0,Transfer Bank,Ya,Tidak,0
+14,136.58,Bulanan,Fiber,4.0,Debit Otomatis,Tidak,Tidak,1
+34,115.76,Bulanan,Fiber,2.0,Debit Otomatis,Tidak,Tidak,1
+10,98.22,Bulanan,DSL,4.0,Debit Otomatis,Ya,Tidak,1
+50,140.51,Bulanan,Fiber,0.0,Kartu Kredit,Ya,Tidak,0
+35,103.41,Bulanan,Fiber,0.0,Transfer Bank,Ya,Tidak,0
+24,156.17,Bulanan,Fiber,1.0,Debit Otomatis,Ya,Tidak,1
+17,166.24,1 Tahun,Fiber,3.0,E-Wallet,Ya,Tidak,1
+41,100.62,1 Tahun,Tidak Ada,1.0,Transfer Bank,Ya,Tidak,0
+49,86.39,Bulanan,DSL,1.0,Debit Otomatis,Tidak,Ya,0
+68,133.15,Bulanan,Fiber,0.0,Tidak Di Ketahui,Ya,Tidak,0
+32,120.59,Bulanan,Fiber,0.0,Kartu Kredit,Ya,Ya,0
+12,149.59,1 Tahun,Fiber,1.0,Debit Otomatis,Ya,Tidak,1
+60,99.45,Bulanan,DSL,3.0,Debit Otomatis,Ya,Ya,0
+46,27.15,Bulanan,Tidak Ada,1.0,E-Wallet,Tidak,Ya,0
+51,47.66,Bulanan,Tidak Ada,1.0,E-Wallet,Ya,Tidak,0
+8,144.78,Bulanan,Fiber,2.0,Kartu Kredit,Tidak,Tidak,1
+23,165.38,Bulanan,Fiber,0.0,Debit Otomatis,Tidak,Tidak,0
+56,128.05,1 Tahun,Tidak Di Ketahui,1.0,Debit Otomatis,Ya,Ya,0
+60,94.24,1 Tahun,DSL,1.0,Debit Otomatis,Tidak,Tidak,0
+32,113.61,1 Tahun,Fiber,2.0,E-Wallet,Tidak,Tidak,1
+58,82.19,1 Tahun,DSL,0.0,Transfer Bank,Ya,Tidak,0
+61,88.85,1 Tahun,DSL,1.0,Kartu Kredit,Ya,Tidak,0
+28,144.75,Bulanan,Fiber,0.0,Kartu Kredit,Tidak,Tidak,1
+65,155.55,1 Tahun,Fiber,2.0,Debit Otomatis,Tidak,Tidak,0
+21,144.78,Bulanan,Fiber,1.0,E-Wallet,Ya,Tidak,1
+18,161.12,Bulanan,Fiber,1.0,E-Wallet,Ya,Tidak,1
+50,166.17,1 Tahun,Fiber,2.0,Transfer Bank,Ya,Tidak,0
+46,126.81,Bulanan,DSL,0.0,Debit Otomatis,Tidak,Tidak,0
+11,157.53,Bulanan,Fiber,2.0,Kartu Kredit,Ya,Ya,1
+60,144.19,1 Tahun,Fiber,3.0,Transfer Bank,Ya,Tidak,0
+15,117.2,2 Tahun,Tidak Di Ketahui,2.0,Debit Otomatis,Tidak,Tidak,0
+58,101.94,2 Tahun,Tidak Di Ketahui,1.0,Transfer Bank,Tidak,Tidak,1
+1,159.27,Bulanan,Fiber,0.0,Transfer Bank,Tidak,Tidak,1
+58,63.0,Bulanan,DSL,2.0,Transfer Bank,Ya,Tidak,0
+57,26.49,1 Tahun,Tidak Ada,0.0,Kartu Kredit,Ya,Ya,0
+57,88.95,Bulanan,DSL,2.0,Transfer Bank,Tidak,Ya,0
+48,112.15,2 Tahun,DSL,0.0,Debit Otomatis,Tidak,Ya,0
+34,144.53,Bulanan,Fiber,2.0,E-Wallet,Ya,Tidak,1
+51,70.01,Bulanan,Tidak Ada,1.0,Kartu Kredit,Tidak,Ya,0
+20,173.94,Bulanan,Fiber,3.0,Transfer Bank,Ya,Tidak,1
+57,71.38,2 Tahun,Tidak Ada,4.0,Kartu Kredit,Ya,Tidak,0
+41,121.52,Bulanan,Tidak Di Ketahui,2.0,Transfer Bank,Ya,Tidak,1
+34,122.19,Bulanan,Fiber,0.0,Debit Otomatis,Ya,Tidak,0
+37,155.62,Bulanan,Fiber,2.0,Kartu Kredit,Ya,Tidak,1
+41,81.63,Bulanan,DSL,1.0,Kartu Kredit,Tidak,Ya,0
+3,58.72,Bulanan,DSL,1.0,Transfer Bank,Ya,Tidak,1
+11,138.68,1 Tahun,Fiber,0.0,Transfer Bank,Ya,Ya,0
+18,124.14,Bulanan,DSL,1.0,Transfer Bank,Ya,Ya,0
+9,105.14,2 Tahun,DSL,1.0,Transfer Bank,Ya,Tidak,0
+32,139.39,2 Tahun,DSL,2.0,E-Wallet,Ya,Ya,0
+49,148.9,Bulanan,Fiber,0.0,Debit Otomatis,Ya,Tidak,1
+48,198.85,Bulanan,Fiber,0.0,Debit Otomatis,Ya,Tidak,0
+34,98.91,1 Tahun,DSL,2.0,Kartu Kredit,Tidak,Tidak,0
+62,145.49,Bulanan,Fiber,2.0,Debit Otomatis,Tidak,Tidak,1
+41,25.0,Bulanan,Tidak Ada,2.0,E-Wallet,Ya,Tidak,0
+6,169.43,2 Tahun,Fiber,2.0,Transfer Bank,Tidak,Tidak,1
+56,94.05,2 Tahun,DSL,0.0,Transfer Bank,Tidak,Tidak,0
+42,130.76,1 Tahun,Fiber,1.0,E-Wallet,Tidak,Tidak,0
+46,173.19,Bulanan,Fiber,3.0,Kartu Kredit,Tidak,Tidak,1
+41,120.48,1 Tahun,DSL,1.0,Transfer Bank,Tidak,Tidak,0
+40,119.91,1 Tahun,DSL,0.0,Debit Otomatis,Tidak,Tidak,0
+7,87.03,Bulanan,DSL,4.0,E-Wallet,Tidak,Ya,0
+41,47.66,1 Tahun,Tidak Ada,1.0,E-Wallet,Ya,Tidak,1
+58,43.68,Bulanan,Tidak Ada,0.0,Debit Otomatis,Tidak,Tidak,0
+22,112.22,Bulanan,DSL,1.0,Debit Otomatis,Tidak,Tidak,1
+44,179.18,Bulanan,Fiber,3.0,Debit Otomatis,Tidak,Tidak,1
+3,103.1,Bulanan,DSL,1.0,Kartu Kredit,Ya,Tidak,0
+26,88.45,Bulanan,Tidak Ada,2.0,Debit Otomatis,Ya,Tidak,0
+32,164.74,2 Tahun,Fiber,0.0,E-Wallet,Ya,Tidak,0
+71,139.83,2 Tahun,Fiber,0.0,E-Wallet,Ya,Tidak,0
+16,113.23,1 Tahun,DSL,2.0,Debit Otomatis,Ya,Tidak,0
+20,132.53,2 Tahun,DSL,1.0,Transfer Bank,Ya,Ya,0
+30,138.96,2 Tahun,DSL,1.0,Kartu Kredit,Ya,Ya,0
+72,71.11,Bulanan,Tidak Ada,4.0,Transfer Bank,Ya,Tidak,0
+62,94.05,Bulanan,DSL,1.0,Kartu Kredit,Ya,Tidak,0
+3,140.23,Bulanan,Fiber,0.0,Kartu Kredit,Tidak,Tidak,1
+17,157.67,Bulanan,Fiber,1.0,Debit Otomatis,Ya,Tidak,1
+60,181.83,1 Tahun,Fiber,3.0,Debit Otomatis,Ya,Tidak,1
+5,154.54,Bulanan,Fiber,2.0,Kartu Kredit,Ya,Tidak,1
+62,105.0,Bulanan,DSL,4.0,Kartu Kredit,Ya,Ya,0
+21,96.13,Bulanan,DSL,2.0,E-Wallet,Ya,Ya,0
+67,137.79,Bulanan,Fiber,1.0,Debit Otomatis,Tidak,Ya,0
+22,141.43,2 Tahun,Fiber,0.0,Debit Otomatis,Tidak,Tidak,0
+32,47.98,Bulanan,Tidak Ada,1.0,Transfer Bank,Ya,Tidak,0
+48,182.8,Bulanan,Fiber,1.0,Transfer Bank,Tidak,Tidak,1
+10,89.73,Bulanan,DSL,1.0,E-Wallet,Ya,Tidak,0
+41,146.16,Bulanan,Fiber,1.0,Kartu Kredit,Ya,Tidak,0
+37,75.96,1 Tahun,DSL,1.0,Transfer Bank,Ya,Tidak,0
+57,144.78,Bulanan,Fiber,0.0,Transfer Bank,Ya,Tidak,0
+72,125.07,Bulanan,DSL,3.0,Kartu Kredit,Tidak,Tidak,0
+48,180.74,Bulanan,Fiber,0.0,Kartu Kredit,Tidak,Tidak,1
+30,99.47,2 Tahun,DSL,2.0,E-Wallet,Tidak,Tidak,0
+30,157.64,1 Tahun,Fiber,3.0,Transfer Bank,Ya,Tidak,1
+31,141.62,1 Tahun,Fiber,1.0,E-Wallet,Tidak,Tidak,1
+59,106.62,1 Tahun,DSL,1.0,E-Wallet,Ya,Tidak,0
+24,151.91,1 Tahun,Fiber,3.0,Kartu Kredit,Ya,Tidak,0
+13,146.28,Bulanan,Fiber,1.0,Transfer Bank,Ya,Tidak,0
+25,101.94,Bulanan,Tidak Di Ketahui,2.0,E-Wallet,Tidak,Ya,0
+2,154.94,Bulanan,Fiber,1.0,E-Wallet,Tidak,Tidak,1
+8,138.53,Bulanan,Fiber,1.0,Kartu Kredit,Ya,Tidak,1
+7,39.67,2 Tahun,Tidak Ada,1.0,Kartu Kredit,Ya,Ya,0
+56,182.56,Bulanan,Fiber,1.0,E-Wallet,Tidak,Tidak,1
+53,154.63,1 Tahun,DSL,1.0,Kartu Kredit,Tidak,Ya,0
+51,25.0,2 Tahun,Tidak Ada,0.0,Kartu Kredit,Ya,Tidak,0
+34,117.29,Bulanan,Fiber,1.0,Kartu Kredit,Tidak,Tidak,0
+52,94.05,2 Tahun,DSL,0.0,Kartu Kredit,Tidak,Ya,0
+12,42.73,1 Tahun,Tidak Ada,1.0,E-Wallet,Tidak,Tidak,0
+65,114.71,2 Tahun,DSL,1.0,Kartu Kredit,Ya,Tidak,0
+37,158.01,Bulanan,Fiber,0.0,Kartu Kredit,Tidak,Tidak,0
+68,148.78,Bulanan,Fiber,0.0,E-Wallet,Ya,Tidak,0
+11,156.64,Bulanan,Fiber,0.0,Kartu Kredit,Tidak,Tidak,1
+36,79.77,Bulanan,DSL,0.0,Transfer Bank,Ya,Tidak,1
+51,39.63,Bulanan,Tidak Ada,2.0,Debit Otomatis,Ya,Tidak,0
+36,44.56,2 Tahun,Tidak Ada,1.0,Transfer Bank,Ya,Ya,0
+33,110.15,1 Tahun,Fiber,2.0,E-Wallet,Ya,Tidak,0
+12,69.45,Bulanan,DSL,1.0,Kartu Kredit,Ya,Tidak,0
+28,120.33,Bulanan,Fiber,0.0,Transfer Bank,Ya,Tidak,0
+18,61.81,Bulanan,Tidak Ada,3.0,Transfer Bank,Ya,Tidak,0
+22,150.4,Bulanan,Fiber,1.0,Debit Otomatis,Ya,Tidak,0
+50,58.44,2 Tahun,Tidak Ada,2.0,Kartu Kredit,Tidak,Ya,0
+46,54.53,Bulanan,DSL,4.0,Kartu Kredit,Tidak,Tidak,1
+44,112.36,Bulanan,Fiber,1.0,E-Wallet,Tidak,Tidak,0
+27,159.59,1 Tahun,Fiber,1.0,Transfer Bank,Ya,Ya,0
+70,33.87,Bulanan,DSL,2.0,E-Wallet,Ya,Tidak,0
+7,171.94,Bulanan,Fiber,2.0,Kartu Kredit,Tidak,Tidak,1
+25,54.89,1 Tahun,DSL,0.0,E-Wallet,Ya,Ya,0
+9,63.55,1 Tahun,Tidak Ada,0.0,Transfer Bank,Ya,Ya,0
+25,75.45,2 Tahun,DSL,2.0,Debit Otomatis,Tidak,Tidak,0
+70,168.08,1 Tahun,Fiber,2.0,Transfer Bank,Tidak,Tidak,0
+27,215.58,Bulanan,Fiber,0.0,E-Wallet,Ya,Ya,1
+66,94.99,1 Tahun,Fiber,2.0,E-Wallet,Tidak,Tidak,0
+36,47.66,2 Tahun,Tidak Ada,0.0,Kartu Kredit,Ya,Tidak,0
+51,105.22,1 Tahun,Fiber,3.0,Transfer Bank,Tidak,Tidak,0
+33,154.39,2 Tahun,Fiber,1.0,Kartu Kredit,Ya,Tidak,1
+20,140.45,1 Tahun,Fiber,1.0,Debit Otomatis,Ya,Tidak,0
+56,47.86,2 Tahun,Tidak Di Ketahui,1.0,Debit Otomatis,Tidak,Tidak,0
+70,124.94,Bulanan,Fiber,1.0,Debit Otomatis,Ya,Tidak,0
+19,62.17,1 Tahun,Tidak Ada,3.0,Transfer Bank,Tidak,Tidak,0
+57,63.14,Bulanan,DSL,1.0,E-Wallet,Ya,Ya,0
+19,122.32,1 Tahun,DSL,1.0,Transfer Bank,Tidak,Tidak,1
+52,36.0,1 Tahun,Tidak Ada,2.0,E-Wallet,Tidak,Ya,0
+57,64.14,2 Tahun,DSL,2.0,Kartu Kredit,Ya,Tidak,0
+33,47.66,2 Tahun,Tidak Ada,0.0,E-Wallet,Tidak,Ya,0
+54,143.52,Bulanan,Fiber,1.0,E-Wallet,Ya,Tidak,1
+20,136.97,1 Tahun,DSL,0.0,Debit Otomatis,Ya,Tidak,0
+6,121.87,1 Tahun,DSL,1.0,Kartu Kredit,Ya,Tidak,1
+7,77.44,Bulanan,DSL,3.0,Kartu Kredit,Tidak,Tidak,1
+33,43.13,Bulanan,Tidak Ada,0.0,E-Wallet,Tidak,Ya,0
+65,47.66,Bulanan,Tidak Ada,1.0,Transfer Bank,Tidak,Tidak,0
+10,128.58,1 Tahun,DSL,1.0,Transfer Bank,Tidak,Tidak,1
+33,104.63,Bulanan,DSL,0.0,E-Wallet,Tidak,Tidak,0
+51,148.88,2 Tahun,Fiber,0.0,Debit Otomatis,Ya,Tidak,0
+15,144.78,Bulanan,Fiber,3.0,E-Wallet,Tidak,Tidak,1
+52,143.89,2 Tahun,Fiber,3.0,Debit Otomatis,Ya,Ya,0
+23,173.7,Bulanan,Fiber,2.0,Transfer Bank,Ya,Tidak,1
+59,145.08,1 Tahun,Fiber,2.0,Kartu Kredit,Ya,Ya,0
+42,136.31,Bulanan,Fiber,0.0,E-Wallet,Ya,Tidak,0
+40,82.58,1 Tahun,DSL,1.0,Kartu Kredit,Ya,Tidak,0
+13,132.82,2 Tahun,Fiber,1.0,Transfer Bank,Ya,Tidak,1
+34,25.0,2 Tahun,Tidak Ada,0.0,Transfer Bank,Ya,Tidak,0
+62,78.49,2 Tahun,DSL,2.0,Debit Otomatis,Ya,Tidak,0
+2,177.97,Bulanan,Fiber,2.0,E-Wallet,Tidak,Tidak,1
+55,140.45,Bulanan,Fiber,1.0,Kartu Kredit,Tidak,Tidak,0
+36,160.5,Bulanan,Fiber,0.0,Tidak Di Ketahui,Ya,Ya,0
+52,25.0,Bulanan,Tidak Ada,1.0,Transfer Bank,Ya,Tidak,0
+48,157.5,1 Tahun,Fiber,1.0,Debit Otomatis,Ya,Tidak,0
+32,91.45,1 Tahun,DSL,3.0,Transfer Bank,Ya,Tidak,0
+23,34.41,1 Tahun,Tidak Ada,2.0,Debit Otomatis,Tidak,Ya,0
+46,48.98,2 Tahun,Tidak Ada,1.0,Transfer Bank,Ya,Tidak,0
+11,134.09,1 Tahun,Fiber,0.0,Kartu Kredit,Tidak,Tidak,1
+43,98.27,2 Tahun,Fiber,2.0,Kartu Kredit,Tidak,Ya,0
+7,165.29,Bulanan,Fiber,2.0,Debit Otomatis,Ya,Ya,1
+47,150.35,Bulanan,Fiber,1.0,Transfer Bank,Tidak,Tidak,1
+46,138.09,1 Tahun,Fiber,2.0,Kartu Kredit,Ya,Tidak,0
+7,73.74,2 Tahun,DSL,1.0,Kartu Kredit,Tidak,Tidak,0
+55,25.0,Bulanan,Tidak Ada,1.0,Kartu Kredit,Tidak,Tidak,0
+30,99.93,Bulanan,DSL,5.0,Transfer Bank,Tidak,Tidak,1
+57,130.5,1 Tahun,DSL,4.0,Debit Otomatis,Tidak,Tidak,0
+3,149.47,Bulanan,Fiber,2.0,Kartu Kredit,Tidak,Tidak,1
+13,64.58,Bulanan,DSL,0.0,Kartu Kredit,Tidak,Tidak,0
+36,99.95,2 Tahun,DSL,1.0,Kartu Kredit,Ya,Tidak,0
+14,43.83,1 Tahun,Tidak Ada,1.0,Debit Otomatis,Tidak,Ya,0
+24,64.01,Bulanan,Tidak Ada,5.0,Kartu Kredit,Tidak,Ya,1
+48,158.35,2 Tahun,Fiber,1.0,Kartu Kredit,Ya,Tidak,0
+11,79.31,Bulanan,Fiber,0.0,Kartu Kredit,Tidak,Tidak,0
+49,157.0,2 Tahun,Fiber,3.0,Kartu Kredit,Ya,Tidak,1
+8,122.92,Bulanan,Fiber,1.0,Transfer Bank,Ya,Tidak,1
+13,25.0,1 Tahun,Tidak Ada,1.0,E-Wallet,Ya,Ya,0
+43,140.85,Bulanan,Fiber,1.0,Transfer Bank,Ya,Tidak,1
+58,104.04,Bulanan,DSL,1.0,Transfer Bank,Tidak,Tidak,0
+13,58.9,2 Tahun,DSL,3.0,Transfer Bank,Ya,Tidak,0
+22,144.78,Bulanan,Fiber,2.0,Kartu Kredit,Ya,Ya,1
+67,161.79,Bulanan,Fiber,0.0,Debit Otomatis,Ya,Tidak,1
+72,96.03,Bulanan,DSL,1.0,E-Wallet,Ya,Tidak,1
+42,94.05,1 Tahun,DSL,1.0,Debit Otomatis,Tidak,Tidak,0
+33,123.45,2 Tahun,Fiber,1.0,Kartu Kredit,Tidak,Tidak,0
+25,144.78,2 Tahun,Fiber,0.0,Debit Otomatis,Ya,Tidak,0
+45,61.75,Bulanan,DSL,1.0,Transfer Bank,Ya,Tidak,0
+43,168.42,Bulanan,Fiber,0.0,E-Wallet,Ya,Tidak,0
+22,41.37,Bulanan,Tidak Ada,0.0,Debit Otomatis,Tidak,Tidak,0
+2,142.89,1 Tahun,Fiber,1.0,E-Wallet,Ya,Tidak,1
+11,107.42,2 Tahun,Fiber,0.0,Debit Otomatis,Ya,Tidak,0
+70,94.05,1 Tahun,DSL,1.0,Kartu Kredit,Ya,Tidak,0
+31,108.5,1 Tahun,DSL,3.0,Transfer Bank,Tidak,Tidak,0
+35,65.6,Bulanan,DSL,1.0,Debit Otomatis,Ya,Tidak,0
+34,155.97,2 Tahun,Fiber,2.0,Transfer Bank,Ya,Tidak,0
+57,46.96,Bulanan,Tidak Ada,0.0,Debit Otomatis,Tidak,Tidak,0
+5,80.84,Bulanan,DSL,3.0,E-Wallet,Tidak,Tidak,1
+6,163.8,Bulanan,Fiber,1.0,Debit Otomatis,Ya,Tidak,1
+20,96.55,Bulanan,Fiber,3.0,Kartu Kredit,Tidak,Tidak,0
+36,152.63,Bulanan,Fiber,1.0,Debit Otomatis,Tidak,Tidak,0
+49,130.63,Bulanan,Tidak Di Ketahui,2.0,Transfer Bank,Ya,Tidak,1
+36,176.68,Bulanan,Fiber,1.0,Kartu Kredit,Tidak,Tidak,1
+32,103.58,1 Tahun,DSL,1.0,Transfer Bank,Ya,Tidak,0
+68,138.36,Bulanan,Fiber,1.0,Debit Otomatis,Tidak,Tidak,0
+12,31.01,Bulanan,Tidak Ada,0.0,E-Wallet,Ya,Tidak,0
+42,138.34,2 Tahun,Fiber,0.0,Debit Otomatis,Tidak,Tidak,1
+40,56.96,1 Tahun,Tidak Ada,0.0,Debit Otomatis,Ya,Ya,0
+35,127.24,Bulanan,Fiber,0.0,Kartu Kredit,Ya,Tidak,1
+59,161.66,Bulanan,Fiber,2.0,Transfer Bank,Tidak,Tidak,1
+20,141.93,2 Tahun,DSL,3.0,Debit Otomatis,Ya,Ya,0
+69,93.64,Bulanan,Tidak Di Ketahui,1.0,Kartu Kredit,Tidak,Tidak,0
+24,65.42,Bulanan,DSL,3.0,Transfer Bank,Tidak,Tidak,0
+40,115.42,2 Tahun,Fiber,3.0,Debit Otomatis,Tidak,Ya,1
+38,112.08,Bulanan,DSL,1.0,Debit Otomatis,Ya,Tidak,0
+62,94.05,1 Tahun,DSL,3.0,Kartu Kredit,Tidak,Tidak,0
+32,114.29,1 Tahun,DSL,1.0,Debit Otomatis,Ya,Tidak,0
+21,133.26,1 Tahun,Fiber,0.0,Transfer Bank,Ya,Tidak,1
+2,113.27,Bulanan,DSL,1.0,Transfer Bank,Tidak,Tidak,1
+27,91.52,Bulanan,DSL,1.0,Kartu Kredit,Tidak,Tidak,0
+60,28.88,Bulanan,Tidak Ada,2.0,E-Wallet,Ya,Tidak,0
+1,136.18,Bulanan,Fiber,3.0,Transfer Bank,Ya,Ya,1
+65,118.66,2 Tahun,Fiber,1.0,Transfer Bank,Tidak,Tidak,1
+40,138.77,Bulanan,DSL,1.0,E-Wallet,Tidak,Tidak,1
+11,94.05,1 Tahun,DSL,1.0,Debit Otomatis,Ya,Tidak,0
+22,94.05,1 Tahun,DSL,1.0,E-Wallet,Tidak,Tidak,0
+40,133.19,1 Tahun,Fiber,0.0,Debit Otomatis,Ya,Tidak,0
+23,121.86,Bulanan,Fiber,2.0,Debit Otomatis,Ya,Tidak,0
+8,89.85,Bulanan,DSL,2.0,E-Wallet,Tidak,Tidak,0
+48,169.23,2 Tahun,Fiber,2.0,E-Wallet,Tidak,Tidak,0
+49,133.54,1 Tahun,Fiber,3.0,Debit Otomatis,Ya,Tidak,0
+9,75.85,2 Tahun,DSL,0.0,Kartu Kredit,Ya,Tidak,0
+21,98.42,2 Tahun,Tidak Di Ketahui,1.0,Transfer Bank,Ya,Tidak,0
+18,55.98,1 Tahun,Tidak Ada,0.0,Debit Otomatis,Tidak,Tidak,0
+48,181.14,Bulanan,Fiber,1.0,Kartu Kredit,Ya,Tidak,1
+53,152.78,1 Tahun,Fiber,0.0,Debit Otomatis,Ya,Tidak,0
+53,59.17,Bulanan,Tidak Ada,0.0,Tidak Di Ketahui,Tidak,Ya,0
+68,160.82,1 Tahun,Fiber,2.0,Debit Otomatis,Ya,Tidak,0
+56,119.63,2 Tahun,Fiber,0.0,Transfer Bank,Ya,Tidak,0
+24,123.81,Bulanan,Fiber,0.0,E-Wallet,Ya,Tidak,1
+8,71.15,Bulanan,DSL,1.0,Kartu Kredit,Tidak,Tidak,1
+45,25.0,Bulanan,Tidak Ada,2.0,Kartu Kredit,Ya,Ya,0
+66,112.5,2 Tahun,DSL,2.0,Kartu Kredit,Ya,Tidak,0
+71,101.38,Bulanan,DSL,2.0,Debit Otomatis,Ya,Tidak,0
+17,146.75,Bulanan,Fiber,2.0,Kartu Kredit,Tidak,Tidak,1
+18,87.96,Bulanan,Fiber,1.0,Debit Otomatis,Tidak,Ya,0
+3,190.22,Bulanan,Fiber,1.0,Kartu Kredit,Ya,Ya,0
+11,125.33,Bulanan,Fiber,2.0,Transfer Bank,Ya,Tidak,0
+40,190.14,Bulanan,Fiber,0.0,Debit Otomatis,Tidak,Tidak,1
+40,113.12,Bulanan,Fiber,1.0,Transfer Bank,Ya,Ya,0
+27,127.13,Bulanan,Fiber,1.0,Tidak Di Ketahui,Ya,Ya,0
+23,46.54,Bulanan,DSL,1.0,Debit Otomatis,Ya,Tidak,0
+60,102.97,Bulanan,DSL,1.0,Debit Otomatis,Ya,Ya,1
+34,120.77,Bulanan,Fiber,3.0,Debit Otomatis,Ya,Tidak,0
+59,71.39,1 Tahun,DSL,3.0,Kartu Kredit,Ya,Tidak,0
+70,64.8,Bulanan,DSL,0.0,Debit Otomatis,Ya,Tidak,0
+23,112.1,Bulanan,DSL,2.0,Kartu Kredit,Ya,Tidak,0
+15,110.65,Bulanan,DSL,2.0,E-Wallet,Tidak,Ya,1
+69,184.86,Bulanan,Fiber,0.0,E-Wallet,Ya,Tidak,0
+46,79.91,Bulanan,DSL,0.0,Transfer Bank,Ya,Tidak,0
+21,149.81,Bulanan,Fiber,3.0,Kartu Kredit,Tidak,Tidak,1
+45,116.63,2 Tahun,Fiber,0.0,Kartu Kredit,Ya,Tidak,0
+38,137.63,Bulanan,Fiber,0.0,Kartu Kredit,Tidak,Tidak,0
+66,133.59,Bulanan,Fiber,3.0,Kartu Kredit,Ya,Tidak,0
+19,155.22,Bulanan,Fiber,2.0,Tidak Di Ketahui,Tidak,Tidak,1
+72,167.37,Bulanan,Fiber,2.0,Transfer Bank,Ya,Tidak,0
+68,116.8,Bulanan,DSL,2.0,Transfer Bank,Ya,Tidak,0
+14,126.46,1 Tahun,Fiber,0.0,Debit Otomatis,Ya,Ya,1
+12,166.97,2 Tahun,Fiber,2.0,Kartu Kredit,Ya,Tidak,0
+39,144.78,Bulanan,Fiber,1.0,E-Wallet,Ya,Tidak,1
+4,137.86,Bulanan,Fiber,2.0,E-Wallet,Tidak,Tidak,1
+22,144.78,Bulanan,Fiber,1.0,E-Wallet,Tidak,Tidak,0
+32,132.68,Bulanan,Fiber,3.0,Kartu Kredit,Ya,Tidak,0
+70,183.33,1 Tahun,Fiber,1.0,Kartu Kredit,Tidak,Tidak,0
+72,101.76,Bulanan,DSL,1.0,Debit Otomatis,Tidak,Tidak,0
+11,48.84,Bulanan,Tidak Ada,1.0,Debit Otomatis,Tidak,Tidak,0
+65,89.23,2 Tahun,DSL,0.0,Kartu Kredit,Tidak,Tidak,0
+7,148.81,Bulanan,DSL,1.0,E-Wallet,Tidak,Tidak,1
+54,73.71,Bulanan,Tidak Ada,0.0,Debit Otomatis,Ya,Tidak,0
+61,29.14,1 Tahun,Tidak Ada,2.0,Transfer Bank,Tidak,Tidak,0
+65,88.98,Bulanan,DSL,1.0,Debit Otomatis,Tidak,Tidak,0
+17,40.29,Bulanan,Tidak Ada,1.0,Kartu Kredit,Ya,Tidak,0
+65,48.21,Bulanan,Tidak Ada,1.0,Debit Otomatis,Ya,Ya,0
+9,79.57,2 Tahun,DSL,1.0,E-Wallet,Ya,Tidak,0
+38,154.65,Bulanan,Fiber,2.0,Debit Otomatis,Tidak,Tidak,0
+34,176.95,Bulanan,Fiber,0.0,Transfer Bank,Ya,Tidak,1
+23,144.78,Bulanan,Fiber,3.0,Transfer Bank,Tidak,Tidak,0
+2,120.18,Bulanan,Fiber,1.0,Debit Otomatis,Tidak,Tidak,0
+56,84.37,1 Tahun,DSL,1.0,E-Wallet,Tidak,Tidak,0
+25,135.39,Bulanan,Fiber,2.0,E-Wallet,Ya,Tidak,1
+48,138.97,1 Tahun,DSL,1.0,Transfer Bank,Tidak,Ya,0
+30,117.04,1 Tahun,DSL,2.0,Transfer Bank,Tidak,Tidak,0
+27,115.78,2 Tahun,DSL,0.0,Debit Otomatis,Ya,Tidak,0
+64,139.18,Bulanan,Fiber,2.0,Kartu Kredit,Tidak,Tidak,0
+7,138.7,2 Tahun,Fiber,1.0,E-Wallet,Ya,Tidak,1
+54,63.06,1 Tahun,DSL,2.0,Kartu Kredit,Tidak,Tidak,0
+54,112.2,Bulanan,DSL,0.0,Kartu Kredit,Ya,Tidak,0
+28,55.8,1 Tahun,Tidak Ada,2.0,Transfer Bank,Ya,Tidak,0
+19,73.29,2 Tahun,Tidak Ada,2.0,Debit Otomatis,Ya,Ya,0
+1,40.36,Bulanan,Tidak Ada,3.0,Debit Otomatis,Ya,Tidak,0
+68,141.88,2 Tahun,Fiber,1.0,Transfer Bank,Ya,Tidak,0
+69,148.74,Bulanan,Fiber,1.0,Kartu Kredit,Tidak,Tidak,0
+18,164.62,1 Tahun,Fiber,1.0,E-Wallet,Ya,Tidak,1
+3,62.66,2 Tahun,DSL,3.0,Kartu Kredit,Ya,Tidak,0
+9,61.19,Bulanan,Tidak Ada,1.0,E-Wallet,Tidak,Tidak,0
+5,144.55,2 Tahun,Fiber,4.0,Kartu Kredit,Tidak,Tidak,1
+60,71.71,Bulanan,DSL,1.0,Transfer Bank,Ya,Tidak,0
+65,99.14,1 Tahun,Fiber,0.0,Kartu Kredit,Tidak,Tidak,0
+12,142.0,1 Tahun,Fiber,1.0,E-Wallet,Ya,Tidak,0
+54,176.85,Bulanan,Fiber,3.0,Transfer Bank,Tidak,Tidak,1
+13,181.84,Bulanan,Fiber,3.0,Debit Otomatis,Ya,Tidak,1
+27,52.82,Bulanan,Tidak Ada,0.0,Transfer Bank,Tidak,Tidak,0
+44,188.16,Bulanan,Fiber,1.0,Transfer Bank,Tidak,Ya,0
+52,94.06,Bulanan,DSL,1.0,E-Wallet,Tidak,Ya,0
+63,115.97,Bulanan,DSL,0.0,E-Wallet,Ya,Tidak,0
+4,135.07,Bulanan,Fiber,1.0,Kartu Kredit,Tidak,Tidak,1
+15,133.68,Bulanan,Fiber,3.0,Kartu Kredit,Ya,Tidak,0
+21,80.09,1 Tahun,DSL,1.0,Transfer Bank,Tidak,Tidak,0
+23,99.67,1 Tahun,Fiber,2.0,E-Wallet,Tidak,Tidak,0
+72,47.66,1 Tahun,Tidak Ada,0.0,Kartu Kredit,Tidak,Tidak,0
+56,130.88,Bulanan,Fiber,1.0,Transfer Bank,Ya,Ya,0
+24,77.37,2 Tahun,DSL,4.0,Kartu Kredit,Ya,Tidak,0
+70,69.04,1 Tahun,DSL,3.0,Tidak Di Ketahui,Tidak,Tidak,0
+36,140.5,Bulanan,Fiber,1.0,Kartu Kredit,Ya,Tidak,0
+37,183.8,Bulanan,Fiber,1.0,Debit Otomatis,Ya,Ya,0
+32,91.06,1 Tahun,Tidak Ada,0.0,Kartu Kredit,Ya,Ya,0
+11,108.46,Bulanan,Fiber,1.0,Tidak Di Ketahui,Tidak,Tidak,1
+68,137.2,Bulanan,Fiber,2.0,Kartu Kredit,Ya,Ya,1
+2,122.24,2 Tahun,Fiber,0.0,Kartu Kredit,Ya,Tidak,0
+13,144.78,Bulanan,Fiber,1.0,Transfer Bank,Ya,Tidak,1
+17,101.31,Bulanan,DSL,0.0,E-Wallet,Tidak,Tidak,1
+21,81.0,2 Tahun,DSL,0.0,Kartu Kredit,Tidak,Tidak,0
+10,146.6,1 Tahun,Fiber,1.0,E-Wallet,Ya,Tidak,1
+2,84.5,Bulanan,DSL,0.0,Kartu Kredit,Ya,Tidak,0
+49,180.51,2 Tahun,Fiber,2.0,Kartu Kredit,Ya,Tidak,0
+70,157.03,2 Tahun,Fiber,2.0,Kartu Kredit,Ya,Tidak,0
+9,109.74,Bulanan,DSL,1.0,Transfer Bank,Tidak,Ya,1
+22,25.0,1 Tahun,Tidak Ada,0.0,E-Wallet,Ya,Tidak,0
+37,143.53,Bulanan,Fiber,3.0,Transfer Bank,Tidak,Tidak,1
+67,190.83,Bulanan,Fiber,1.0,E-Wallet,Ya,Tidak,1
+50,124.17,1 Tahun,DSL,1.0,Debit Otomatis,Tidak,Tidak,0
+56,54.36,Bulanan,DSL,1.0,Debit Otomatis,Ya,Tidak,0
+42,138.1,1 Tahun,Tidak Di Ketahui,1.0,Kartu Kredit,Tidak,Tidak,0
+31,118.57,2 Tahun,Fiber,0.0,Kartu Kredit,Tidak,Tidak,0
+15,132.64,Bulanan,DSL,2.0,Debit Otomatis,Tidak,Tidak,0
+63,150.37,1 Tahun,Fiber,1.0,Kartu Kredit,Ya,Tidak,0
+58,128.11,Bulanan,Fiber,0.0,Kartu Kredit,Ya,Tidak,1
+2,145.75,2 Tahun,Fiber,1.0,Debit Otomatis,Tidak,Tidak,0
+52,87.64,Bulanan,Fiber,1.0,Debit Otomatis,Tidak,Ya,0
+7,121.13,1 Tahun,Fiber,1.0,Debit Otomatis,Ya,Ya,0
+54,45.8,1 Tahun,Tidak Ada,0.0,Transfer Bank,Ya,Tidak,0
+60,113.6,Bulanan,DSL,2.0,Debit Otomatis,Ya,Tidak,0
+10,52.29,1 Tahun,DSL,2.0,Transfer Bank,Tidak,Tidak,0
+32,36.61,1 Tahun,Tidak Ada,1.0,E-Wallet,Tidak,Tidak,0
+9,167.21,1 Tahun,Fiber,1.0,Debit Otomatis,Tidak,Ya,0
+41,113.07,1 Tahun,Fiber,1.0,E-Wallet,Tidak,Tidak,0
+67,50.04,2 Tahun,Tidak Ada,2.0,Debit Otomatis,Ya,Ya,0
+6,146.45,Bulanan,Fiber,5.0,Kartu Kredit,Ya,Tidak,1
+29,94.05,Bulanan,DSL,1.0,Kartu Kredit,Ya,Tidak,1
+71,89.94,Bulanan,DSL,1.0,Kartu Kredit,Tidak,Tidak,1
+22,141.22,1 Tahun,Fiber,0.0,Kartu Kredit,Ya,Ya,0
+10,163.81,Bulanan,Fiber,1.0,E-Wallet,Ya,Tidak,1
+36,115.82,Bulanan,Fiber,2.0,Kartu Kredit,Ya,Ya,0
+37,140.14,Bulanan,Fiber,1.0,E-Wallet,Ya,Ya,1
+48,134.97,2 Tahun,Fiber,2.0,Kartu Kredit,Tidak,Tidak,0
+23,141.94,Bulanan,Fiber,0.0,Kartu Kredit,Ya,Tidak,0
+69,113.66,1 Tahun,DSL,1.0,Transfer Bank,Ya,Tidak,0
+38,57.19,Bulanan,Tidak Ada,0.0,E-Wallet,Tidak,Tidak,0
+21,78.53,2 Tahun,DSL,1.0,Debit Otomatis,Ya,Tidak,0
+70,148.01,Bulanan,Fiber,1.0,Debit Otomatis,Ya,Tidak,0
+67,177.79,Bulanan,Fiber,1.0,Kartu Kredit,Ya,Ya,1
+36,126.71,2 Tahun,Fiber,1.0,Kartu Kredit,Tidak,Tidak,0
+2,148.19,2 Tahun,Fiber,0.0,E-Wallet,Ya,Ya,1
+43,40.75,Bulanan,Tidak Ada,1.0,E-Wallet,Tidak,Tidak,0
+40,143.61,Bulanan,Fiber,2.0,Transfer Bank,Tidak,Ya,0
+11,109.13,1 Tahun,Fiber,0.0,Tidak Di Ketahui,Tidak,Ya,0
+46,126.04,2 Tahun,DSL,0.0,Transfer Bank,Ya,Tidak,0
+61,127.96,Bulanan,Fiber,0.0,Transfer Bank,Tidak,Tidak,0
+8,167.57,Bulanan,Fiber,1.0,E-Wallet,Ya,Ya,1
+53,131.33,1 Tahun,Fiber,3.0,Transfer Bank,Ya,Ya,1
+11,81.24,1 Tahun,DSL,1.0,Kartu Kredit,Ya,Tidak,1
+54,121.69,1 Tahun,DSL,1.0,E-Wallet,Ya,Tidak,0
+31,166.87,1 Tahun,Fiber,1.0,E-Wallet,Ya,Tidak,1
+1,49.59,Bulanan,Tidak Ada,1.0,Kartu Kredit,Ya,Tidak,0
+70,111.75,2 Tahun,DSL,1.0,Transfer Bank,Ya,Tidak,0
+12,88.65,2 Tahun,DSL,2.0,Debit Otomatis,Ya,Ya,0
+43,144.82,1 Tahun,Fiber,1.0,Debit Otomatis,Ya,Ya,0
+14,130.44,Bulanan,Fiber,0.0,Debit Otomatis,Tidak,Tidak,1
+68,47.66,Bulanan,Tidak Ada,3.0,E-Wallet,Ya,Tidak,0
+54,129.74,1 Tahun,Fiber,2.0,Kartu Kredit,Tidak,Tidak,0
+58,127.67,Bulanan,DSL,2.0,Debit Otomatis,Ya,Tidak,0
+32,88.05,2 Tahun,DSL,3.0,Tidak Di Ketahui,Ya,Tidak,0
+34,145.45,Bulanan,Fiber,3.0,Transfer Bank,Ya,Tidak,1
+46,111.69,1 Tahun,DSL,0.0,Debit Otomatis,Ya,Tidak,0
+57,45.53,2 Tahun,Tidak Di Ketahui,2.0,Kartu Kredit,Ya,Tidak,0
+61,88.45,Bulanan,DSL,0.0,Debit Otomatis,Ya,Tidak,0
+2,144.34,Bulanan,Fiber,1.0,Kartu Kredit,Ya,Tidak,0
+48,64.66,1 Tahun,Tidak Ada,1.0,Debit Otomatis,Ya,Tidak,0
+8,80.42,1 Tahun,DSL,3.0,E-Wallet,Ya,Ya,0
+21,92.22,Bulanan,DSL,3.0,Kartu Kredit,Ya,Tidak,1
+60,95.23,1 Tahun,DSL,2.0,Kartu Kredit,Ya,Ya,0
+19,114.02,2 Tahun,DSL,1.0,Debit Otomatis,Ya,Tidak,0
+58,142.8,Bulanan,Fiber,1.0,Transfer Bank,Ya,Tidak,0
+34,144.78,Bulanan,Fiber,1.0,Kartu Kredit,Ya,Ya,1
+17,141.56,Bulanan,Fiber,3.0,Kartu Kredit,Ya,Ya,1
+25,89.77,Bulanan,DSL,0.0,E-Wallet,Ya,Tidak,1
+39,91.24,Bulanan,DSL,2.0,Kartu Kredit,Tidak,Tidak,0
+56,66.03,Bulanan,DSL,0.0,E-Wallet,Ya,Tidak,0
+44,122.19,1 Tahun,Tidak Di Ketahui,0.0,Kartu Kredit,Ya,Tidak,0
+68,83.33,Bulanan,DSL,0.0,Transfer Bank,Ya,Ya,0
+63,69.99,2 Tahun,Tidak Ada,3.0,Transfer Bank,Tidak,Tidak,0
+55,144.27,Bulanan,Fiber,3.0,E-Wallet,Tidak,Ya,1
+44,84.34,Bulanan,DSL,2.0,Kartu Kredit,Tidak,Tidak,0
+21,121.98,1 Tahun,DSL,1.0,Kartu Kredit,Tidak,Tidak,1
+30,129.13,2 Tahun,DSL,1.0,E-Wallet,Ya,Tidak,0
+9,172.62,Bulanan,Fiber,0.0,Kartu Kredit,Tidak,Tidak,1
+27,76.23,Bulanan,DSL,0.0,Kartu Kredit,Ya,Ya,0
+67,34.1,Bulanan,Tidak Ada,1.0,Transfer Bank,Tidak,Ya,0
+31,134.9,Bulanan,DSL,1.0,Kartu Kredit,Ya,Tidak,1
+9,50.31,Bulanan,Tidak Ada,2.0,E-Wallet,Ya,Tidak,0
+47,39.11,Bulanan,Tidak Ada,2.0,E-Wallet,Tidak,Tidak,0
+70,160.8,Bulanan,Fiber,2.0,Debit Otomatis,Ya,Tidak,0
+63,117.16,Bulanan,DSL,1.0,Debit Otomatis,Tidak,Tidak,0
+20,132.43,2 Tahun,Fiber,2.0,Transfer Bank,Ya,Ya,0
+33,47.66,1 Tahun,Tidak Ada,0.0,Kartu Kredit,Tidak,Ya,0
+39,165.38,Bulanan,Tidak Di Ketahui,0.0,Kartu Kredit,Tidak,Tidak,1
+18,119.47,Bulanan,Fiber,0.0,E-Wallet,Ya,Tidak,1
+20,45.27,Bulanan,Tidak Ada,0.0,Kartu Kredit,Tidak,Tidak,0
+18,120.48,Bulanan,Fiber,2.0,Debit Otomatis,Ya,Tidak,1
+72,73.36,1 Tahun,Tidak Di Ketahui,1.0,Kartu Kredit,Tidak,Tidak,0
+54,132.61,2 Tahun,Fiber,1.0,E-Wallet,Ya,Tidak,0
+61,55.5,2 Tahun,Tidak Ada,1.0,Transfer Bank,Ya,Tidak,0
+59,37.92,2 Tahun,Tidak Ada,3.0,Debit Otomatis,Tidak,Tidak,0
+70,130.73,2 Tahun,Fiber,1.0,Debit Otomatis,Ya,Tidak,0
+8,96.13,2 Tahun,DSL,4.0,Debit Otomatis,Ya,Tidak,0
+64,119.77,Bulanan,Fiber,2.0,Kartu Kredit,Ya,Tidak,0
+5,104.43,Bulanan,DSL,0.0,Transfer Bank,Tidak,Tidak,0
+35,119.89,Bulanan,Tidak Di Ketahui,0.0,Tidak Di Ketahui,Ya,Tidak,0
+43,94.05,1 Tahun,DSL,1.0,Kartu Kredit,Tidak,Tidak,0
+26,140.54,Bulanan,Fiber,0.0,Debit Otomatis,Tidak,Tidak,0
+11,153.22,2 Tahun,Fiber,0.0,E-Wallet,Ya,Tidak,0
+14,50.37,1 Tahun,DSL,1.0,E-Wallet,Ya,Tidak,0
+60,106.81,Bulanan,DSL,0.0,Debit Otomatis,Tidak,Tidak,0
+23,163.24,Bulanan,DSL,1.0,Debit Otomatis,Ya,Tidak,1
+23,142.3,Bulanan,Fiber,3.0,Kartu Kredit,Tidak,Tidak,1
+67,142.38,Bulanan,Fiber,1.0,Transfer Bank,Tidak,Tidak,1
+11,61.36,2 Tahun,Tidak Ada,1.0,Transfer Bank,Tidak,Tidak,0
+66,181.2,1 Tahun,Fiber,0.0,Kartu Kredit,Ya,Tidak,1
+67,166.45,1 Tahun,Fiber,1.0,E-Wallet,Tidak,Tidak,1
+44,25.0,Bulanan,Tidak Ada,0.0,Transfer Bank,Tidak,Tidak,0
+12,157.39,Bulanan,Fiber,1.0,Transfer Bank,Ya,Tidak,1
+12,94.05,Bulanan,DSL,0.0,E-Wallet,Ya,Tidak,1
+21,158.69,1 Tahun,Fiber,0.0,Debit Otomatis,Tidak,Tidak,1
+42,25.0,1 Tahun,Tidak Ada,1.0,Transfer Bank,Tidak,Ya,0
+12,101.2,Bulanan,DSL,0.0,E-Wallet,Ya,Tidak,1
+33,25.0,2 Tahun,Tidak Ada,1.0,Transfer Bank,Ya,Tidak,0
+9,172.12,Bulanan,Fiber,2.0,E-Wallet,Ya,Tidak,1
+39,73.97,2 Tahun,DSL,0.0,Debit Otomatis,Ya,Tidak,0
+2,96.63,Bulanan,DSL,2.0,Debit Otomatis,Ya,Tidak,0
+52,126.13,Bulanan,Fiber,1.0,E-Wallet,Tidak,Ya,1
+4,132.98,2 Tahun,Fiber,1.0,E-Wallet,Ya,Ya,1
+15,177.7,Bulanan,Fiber,2.0,Debit Otomatis,Tidak,Tidak,1
+13,47.66,Bulanan,Tidak Ada,0.0,E-Wallet,Ya,Tidak,0
+60,82.7,Bulanan,DSL,2.0,Kartu Kredit,Ya,Ya,0
+4,69.8,Bulanan,DSL,1.0,Debit Otomatis,Ya,Tidak,0
+31,53.82,1 Tahun,Tidak Di Ketahui,3.0,E-Wallet,Ya,Tidak,0
+43,67.47,2 Tahun,DSL,1.0,Debit Otomatis,Tidak,Tidak,0
+38,147.46,2 Tahun,Fiber,2.0,E-Wallet,Tidak,Tidak,0
+50,166.57,Bulanan,Fiber,2.0,Debit Otomatis,Tidak,Ya,1
+58,82.67,Bulanan,DSL,3.0,Transfer Bank,Ya,Ya,0
+29,179.55,Bulanan,Fiber,4.0,Tidak Di Ketahui,Tidak,Tidak,1
+60,29.21,Bulanan,Tidak Ada,3.0,Transfer Bank,Ya,Tidak,0
+23,94.05,Bulanan,DSL,2.0,E-Wallet,Tidak,Tidak,1
+71,121.25,2 Tahun,Fiber,2.0,E-Wallet,Ya,Tidak,0
+37,116.8,2 Tahun,DSL,0.0,Transfer Bank,Ya,Tidak,0
+53,191.15,1 Tahun,Fiber,2.0,Transfer Bank,Ya,Tidak,1
+64,25.0,Bulanan,Tidak Ada,1.0,Debit Otomatis,Ya,Tidak,0
+58,37.38,Bulanan,Tidak Ada,3.0,Debit Otomatis,Ya,Tidak,0
+62,72.83,Bulanan,Tidak Ada,2.0,E-Wallet,Tidak,Ya,0
+39,113.17,Bulanan,Fiber,1.0,Kartu Kredit,Tidak,Tidak,0
+4,157.47,Bulanan,Fiber,3.0,Kartu Kredit,Tidak,Tidak,1
+36,171.87,Bulanan,Fiber,0.0,Transfer Bank,Ya,Ya,0
+14,146.72,Bulanan,Fiber,2.0,Transfer Bank,Tidak,Tidak,1
+65,157.11,2 Tahun,Fiber,0.0,Debit Otomatis,Ya,Ya,0
+18,183.74,Bulanan,Fiber,1.0,Kartu Kredit,Ya,Tidak,1
+17,87.87,2 Tahun,Tidak Ada,1.0,E-Wallet,Ya,Tidak,0
+18,143.64,Bulanan,Tidak Di Ketahui,1.0,E-Wallet,Ya,Tidak,0
+47,133.29,1 Tahun,Fiber,1.0,Kartu Kredit,Ya,Tidak,1
+42,74.76,Bulanan,DSL,2.0,Transfer Bank,Ya,Tidak,0
+69,116.49,Bulanan,DSL,0.0,E-Wallet,Ya,Tidak,0
+30,64.82,Bulanan,DSL,2.0,Transfer Bank,Tidak,Tidak,0
+21,89.44,Bulanan,DSL,0.0,Kartu Kredit,Ya,Tidak,0
+4,47.26,2 Tahun,Tidak Ada,0.0,Debit Otomatis,Tidak,Tidak,0
+1,83.93,Bulanan,DSL,2.0,E-Wallet,Ya,Tidak,0
+27,94.05,1 Tahun,DSL,2.0,Debit Otomatis,Tidak,Tidak,1
+67,151.42,Bulanan,DSL,1.0,Transfer Bank,Tidak,Tidak,0
+38,142.32,Bulanan,Fiber,2.0,Transfer Bank,Tidak,Ya,1
+65,135.42,Bulanan,Fiber,2.0,Kartu Kredit,Tidak,Tidak,1
+8,167.34,Bulanan,Fiber,1.0,Kartu Kredit,Tidak,Tidak,1
+7,150.27,2 Tahun,Fiber,2.0,Transfer Bank,Tidak,Ya,1
+61,126.67,2 Tahun,DSL,0.0,Debit Otomatis,Ya,Tidak,0
+8,148.62,1 Tahun,Fiber,3.0,Transfer Bank,Ya,Tidak,1
+4,139.53,Bulanan,Fiber,6.0,E-Wallet,Tidak,Tidak,1
+30,105.76,Bulanan,Fiber,1.0,E-Wallet,Ya,Tidak,0
+67,59.37,2 Tahun,DSL,2.0,E-Wallet,Ya,Tidak,0
+50,104.61,Bulanan,Fiber,0.0,Transfer Bank,Ya,Tidak,0
+8,103.35,Bulanan,DSL,5.0,Kartu Kredit,Ya,Ya,1
+61,65.03,Bulanan,DSL,1.0,E-Wallet,Ya,Tidak,0
+61,172.62,1 Tahun,Fiber,1.0,Kartu Kredit,Tidak,Tidak,0
+58,95.67,1 Tahun,DSL,3.0,E-Wallet,Tidak,Tidak,0
+65,139.63,1 Tahun,Fiber,1.0,Transfer Bank,Tidak,Tidak,0
+18,126.44,1 Tahun,Fiber,1.0,Transfer Bank,Ya,Ya,0
+71,108.69,Bulanan,DSL,2.0,E-Wallet,Ya,Ya,0
+24,27.3,2 Tahun,Tidak Ada,0.0,E-Wallet,Ya,Tidak,0
+58,144.78,Bulanan,Fiber,1.0,Transfer Bank,Ya,Tidak,0
+42,94.05,1 Tahun,DSL,0.0,Debit Otomatis,Tidak,Tidak,0
+57,152.8,Bulanan,Fiber,2.0,Transfer Bank,Ya,Tidak,0
+46,89.83,2 Tahun,DSL,2.0,Debit Otomatis,Tidak,Tidak,0
+47,109.11,Bulanan,DSL,1.0,E-Wallet,Ya,Tidak,1
+45,94.05,Bulanan,DSL,1.0,Debit Otomatis,Tidak,Ya,1
+57,103.43,Bulanan,DSL,1.0,Debit Otomatis,Tidak,Ya,0
+54,127.03,Bulanan,Fiber,1.0,Kartu Kredit,Ya,Tidak,0
+10,140.55,Bulanan,DSL,1.0,Debit Otomatis,Tidak,Ya,1
+60,82.25,1 Tahun,DSL,2.0,Transfer Bank,Ya,Ya,0
+39,129.23,Bulanan,DSL,0.0,Kartu Kredit,Tidak,Ya,0
+24,140.84,2 Tahun,Fiber,0.0,Transfer Bank,Tidak,Tidak,1
+38,162.76,Bulanan,Fiber,1.0,Kartu Kredit,Ya,Tidak,0
+70,161.15,1 Tahun,Fiber,2.0,Debit Otomatis,Ya,Tidak,0
+62,170.23,Bulanan,Fiber,2.0,Kartu Kredit,Tidak,Tidak,0
+61,126.51,1 Tahun,Fiber,1.0,Transfer Bank,Ya,Tidak,0
+34,168.66,1 Tahun,Fiber,1.0,Kartu Kredit,Tidak,Ya,1
+57,135.62,Bulanan,DSL,2.0,Debit Otomatis,Tidak,Tidak,0
+28,139.31,2 Tahun,Fiber,6.0,E-Wallet,Tidak,Ya,1
+50,95.76,Bulanan,DSL,2.0,E-Wallet,Ya,Tidak,0
+47,83.48,Bulanan,DSL,1.0,Kartu Kredit,Tidak,Tidak,0
+18,87.38,1 Tahun,DSL,1.0,Kartu Kredit,Tidak,Tidak,0
+20,182.65,2 Tahun,Fiber,1.0,E-Wallet,Ya,Tidak,1
+5,72.91,Bulanan,DSL,0.0,E-Wallet,Ya,Tidak,1
+11,74.27,Bulanan,DSL,4.0,Debit Otomatis,Ya,Tidak,0
+32,80.44,2 Tahun,Tidak Ada,2.0,E-Wallet,Ya,Tidak,0
+35,108.74,1 Tahun,DSL,1.0,Debit Otomatis,Tidak,Tidak,0
+12,141.65,2 Tahun,DSL,2.0,Debit Otomatis,Ya,Tidak,1
+31,85.09,Bulanan,DSL,2.0,Transfer Bank,Ya,Ya,0
+44,97.78,1 Tahun,DSL,1.0,Kartu Kredit,Ya,Tidak,0
+17,130.47,Bulanan,Fiber,0.0,Kartu Kredit,Ya,Tidak,1
+25,98.15,2 Tahun,DSL,1.0,Transfer Bank,Ya,Tidak,0
+27,55.97,Bulanan,DSL,1.0,Transfer Bank,Tidak,Tidak,0
+37,60.07,1 Tahun,Tidak Ada,1.0,Debit Otomatis,Tidak,Tidak,0
+27,102.12,Bulanan,DSL,2.0,Kartu Kredit,Ya,Tidak,0
+54,143.73,1 Tahun,Fiber,1.0,Transfer Bank,Tidak,Tidak,0
+24,36.41,1 Tahun,Tidak Ada,1.0,Kartu Kredit,Ya,Tidak,0
+32,125.32,Bulanan,Fiber,1.0,Kartu Kredit,Ya,Tidak,0
+28,161.01,2 Tahun,Fiber,1.0,Transfer Bank,Ya,Tidak,0
+14,119.24,Bulanan,Fiber,0.0,Transfer Bank,Tidak,Tidak,0
+50,156.26,1 Tahun,Fiber,3.0,Debit Otomatis,Tidak,Tidak,0
+17,190.64,Bulanan,Fiber,0.0,Debit Otomatis,Tidak,Tidak,1
+22,177.68,Bulanan,Fiber,1.0,Kartu Kredit,Ya,Ya,1
+58,61.89,Bulanan,DSL,3.0,E-Wallet,Ya,Tidak,0
+69,83.19,Bulanan,DSL,2.0,Debit Otomatis,Tidak,Tidak,0
+49,154.27,Bulanan,Fiber,1.0,Debit Otomatis,Ya,Tidak,0
+66,93.45,1 Tahun,DSL,2.0,Transfer Bank,Tidak,Tidak,0
+62,114.21,1 Tahun,Fiber,2.0,Debit Otomatis,Tidak,Tidak,0
+35,53.48,1 Tahun,Tidak Ada,1.0,Transfer Bank,Ya,Tidak,0
+56,144.78,Bulanan,Fiber,1.0,Transfer Bank,Tidak,Tidak,1
+24,137.12,Bulanan,DSL,2.0,Kartu Kredit,Tidak,Tidak,0
+34,139.43,Bulanan,Fiber,0.0,E-Wallet,Ya,Tidak,1
+39,120.7,1 Tahun,DSL,2.0,Transfer Bank,Tidak,Tidak,0
+70,117.12,2 Tahun,Fiber,0.0,Kartu Kredit,Tidak,Tidak,0
+62,72.38,Bulanan,Tidak Di Ketahui,2.0,Kartu Kredit,Ya,Tidak,0
+36,160.88,1 Tahun,Fiber,0.0,Kartu Kredit,Tidak,Tidak,1
+47,47.66,Bulanan,Tidak Ada,1.0,Debit Otomatis,Ya,Tidak,0
+15,73.94,Bulanan,DSL,0.0,Kartu Kredit,Tidak,Tidak,1
+58,95.53,Bulanan,DSL,0.0,Transfer Bank,Tidak,Tidak,0
+40,64.61,Bulanan,DSL,2.0,Transfer Bank,Tidak,Tidak,0
+39,41.01,1 Tahun,Tidak Ada,2.0,Transfer Bank,Ya,Ya,0
+56,163.41,2 Tahun,Fiber,2.0,Transfer Bank,Tidak,Tidak,1
+46,135.43,Bulanan,Fiber,3.0,E-Wallet,Ya,Tidak,0
+6,139.52,Bulanan,Fiber,1.0,Kartu Kredit,Ya,Tidak,1
+21,120.14,1 Tahun,Fiber,2.0,Kartu Kredit,Ya,Ya,0
+13,80.74,2 Tahun,DSL,1.0,Debit Otomatis,Tidak,Tidak,1
+53,83.68,1 Tahun,Tidak Ada,0.0,E-Wallet,Ya,Ya,0
+3,46.6,Bulanan,Tidak Ada,1.0,Transfer Bank,Ya,Tidak,0
+15,72.95,1 Tahun,DSL,1.0,Kartu Kredit,Tidak,Tidak,0
+44,88.08,Bulanan,DSL,3.0,Kartu Kredit,Ya,Tidak,0
+51,59.86,2 Tahun,DSL,1.0,Debit Otomatis,Ya,Tidak,0
+37,25.0,Bulanan,Tidak Ada,1.0,Kartu Kredit,Ya,Tidak,0
+62,174.93,1 Tahun,Fiber,2.0,Transfer Bank,Ya,Tidak,0
+67,91.87,Bulanan,DSL,1.0,E-Wallet,Tidak,Tidak,0
+10,94.05,Bulanan,DSL,0.0,Kartu Kredit,Ya,Tidak,0
+69,142.9,2 Tahun,Fiber,2.0,Transfer Bank,Ya,Tidak,0
+45,144.21,1 Tahun,Fiber,0.0,E-Wallet,Tidak,Ya,0
+46,59.1,Bulanan,Tidak Ada,1.0,Transfer Bank,Tidak,Ya,0
+7,25.0,2 Tahun,Tidak Ada,1.0,Debit Otomatis,Tidak,Ya,0
+45,49.51,2 Tahun,Tidak Ada,0.0,Debit Otomatis,Tidak,Tidak,0
+53,93.92,Bulanan,DSL,1.0,Kartu Kredit,Tidak,Tidak,0
+42,177.69,Bulanan,Fiber,0.0,E-Wallet,Ya,Ya,0
+7,166.22,Bulanan,Fiber,2.0,E-Wallet,Tidak,Tidak,1
+38,70.06,1 Tahun,DSL,0.0,E-Wallet,Tidak,Ya,0
+68,122.33,Bulanan,DSL,5.0,Transfer Bank,Ya,Tidak,0
+53,89.23,Bulanan,DSL,1.0,Kartu Kredit,Ya,Tidak,0
+10,75.1,2 Tahun,DSL,3.0,Transfer Bank,Ya,Tidak,1
+70,149.34,2 Tahun,Fiber,2.0,E-Wallet,Tidak,Tidak,0
+70,90.54,2 Tahun,DSL,2.0,Transfer Bank,Tidak,Tidak,0
+13,178.85,2 Tahun,Fiber,3.0,E-Wallet,Tidak,Tidak,1
+58,144.78,1 Tahun,Fiber,2.0,E-Wallet,Ya,Ya,0
+30,149.52,1 Tahun,Fiber,0.0,Debit Otomatis,Ya,Tidak,0
+43,164.81,1 Tahun,Fiber,4.0,Kartu Kredit,Ya,Tidak,1
+33,119.04,Bulanan,DSL,2.0,Transfer Bank,Ya,Tidak,0
+57,162.24,Bulanan,Fiber,0.0,E-Wallet,Tidak,Tidak,1
+72,176.23,Bulanan,Fiber,1.0,Transfer Bank,Tidak,Ya,1
+58,108.39,1 Tahun,DSL,2.0,Transfer Bank,Tidak,Tidak,0
+68,98.69,Bulanan,DSL,2.0,Debit Otomatis,Tidak,Tidak,0
+69,172.26,Bulanan,Fiber,0.0,Debit Otomatis,Tidak,Tidak,1
+7,143.0,1 Tahun,Fiber,1.0,E-Wallet,Ya,Tidak,0
+19,145.73,Bulanan,Fiber,2.0,Debit Otomatis,Ya,Tidak,1
+52,132.87,Bulanan,DSL,3.0,Transfer Bank,Ya,Tidak,0
+43,144.78,2 Tahun,Fiber,1.0,Transfer Bank,Ya,Tidak,1
+4,144.82,2 Tahun,Fiber,0.0,Kartu Kredit,Ya,Ya,1
+7,135.02,Bulanan,Fiber,1.0,Transfer Bank,Ya,Ya,1
+38,127.19,Bulanan,DSL,0.0,Debit Otomatis,Tidak,Ya,1
+45,162.61,Bulanan,Fiber,1.0,Transfer Bank,Ya,Tidak,1
+13,101.94,1 Tahun,Tidak Di Ketahui,1.0,E-Wallet,Tidak,Tidak,0
+13,137.92,2 Tahun,Fiber,1.0,Debit Otomatis,Tidak,Tidak,0
+10,102.3,Bulanan,DSL,2.0,E-Wallet,Tidak,Tidak,0
+41,144.52,1 Tahun,Fiber,1.0,Transfer Bank,Tidak,Tidak,0
+1,130.38,Bulanan,Fiber,1.0,Kartu Kredit,Ya,Tidak,1
+42,147.84,Bulanan,Fiber,1.0,E-Wallet,Tidak,Tidak,0
+35,100.84,2 Tahun,DSL,2.0,Debit Otomatis,Ya,Tidak,0
+34,36.74,Bulanan,Tidak Ada,1.0,Kartu Kredit,Tidak,Tidak,1
+49,164.88,Bulanan,Fiber,0.0,Kartu Kredit,Ya,Tidak,1
+38,173.35,Bulanan,Fiber,2.0,Debit Otomatis,Ya,Tidak,1
+53,66.34,1 Tahun,Tidak Ada,2.0,Debit Otomatis,Tidak,Tidak,0
+56,94.05,2 Tahun,DSL,1.0,Kartu Kredit,Tidak,Tidak,0
+67,161.63,2 Tahun,Tidak Di Ketahui,0.0,Transfer Bank,Ya,Tidak,0
+58,146.72,Bulanan,Fiber,1.0,E-Wallet,Tidak,Tidak,1
+38,67.81,Bulanan,DSL,5.0,Tidak Di Ketahui,Ya,Tidak,0
+36,109.8,1 Tahun,DSL,3.0,Debit Otomatis,Tidak,Tidak,0
+17,98.21,Bulanan,DSL,2.0,Kartu Kredit,Ya,Tidak,0
+44,102.06,2 Tahun,Tidak Ada,2.0,Transfer Bank,Ya,Tidak,0
+11,127.06,1 Tahun,DSL,1.0,E-Wallet,Ya,Ya,0
+68,160.65,Bulanan,Fiber,1.0,Debit Otomatis,Ya,Tidak,0
+61,150.48,2 Tahun,Fiber,0.0,Debit Otomatis,Ya,Tidak,1
+9,148.6,Bulanan,Fiber,0.0,Transfer Bank,Ya,Tidak,0
+57,122.92,Bulanan,Fiber,3.0,Kartu Kredit,Ya,Ya,1
+9,106.74,1 Tahun,Fiber,3.0,Kartu Kredit,Ya,Tidak,1
+52,125.8,Bulanan,Fiber,0.0,Transfer Bank,Ya,Tidak,0
+7,93.95,1 Tahun,DSL,2.0,Debit Otomatis,Ya,Tidak,0
+36,98.68,1 Tahun,Fiber,1.0,Transfer Bank,Tidak,Ya,0
+48,133.02,2 Tahun,Tidak Di Ketahui,0.0,E-Wallet,Tidak,Tidak,0
+53,89.55,2 Tahun,DSL,2.0,Debit Otomatis,Ya,Tidak,0
+31,90.26,Bulanan,DSL,2.0,E-Wallet,Tidak,Tidak,0
+67,80.44,Bulanan,DSL,4.0,Debit Otomatis,Ya,Tidak,0
+56,87.49,1 Tahun,DSL,0.0,Kartu Kredit,Ya,Ya,0
+15,132.93,2 Tahun,DSL,0.0,Debit Otomatis,Tidak,Tidak,0
+49,159.57,Bulanan,Fiber,2.0,Kartu Kredit,Tidak,Tidak,1
+53,132.67,Bulanan,Fiber,0.0,Transfer Bank,Tidak,Tidak,0
+25,93.5,Bulanan,DSL,1.0,Kartu Kredit,Ya,Tidak,1
+54,144.38,Bulanan,Fiber,0.0,Kartu Kredit,Tidak,Tidak,0
+65,128.1,1 Tahun,Fiber,4.0,E-Wallet,Ya,Ya,0
+59,128.08,Bulanan,Fiber,2.0,Kartu Kredit,Ya,Ya,1
+55,167.23,1 Tahun,Tidak Di Ketahui,3.0,Kartu Kredit,Ya,Ya,1
+46,135.76,2 Tahun,Fiber,1.0,Kartu Kredit,Tidak,Ya,1
+20,120.92,2 Tahun,Fiber,4.0,Kartu Kredit,Ya,Tidak,0
+58,94.05,Bulanan,DSL,0.0,E-Wallet,Tidak,Ya,0
+27,47.6,Bulanan,Tidak Ada,0.0,Kartu Kredit,Tidak,Tidak,0
+39,101.6,1 Tahun,Fiber,3.0,Debit Otomatis,Tidak,Ya,1
+23,44.1,2 Tahun,Tidak Ada,2.0,Kartu Kredit,Tidak,Ya,0
+23,164.1,Bulanan,Fiber,0.0,Debit Otomatis,Tidak,Tidak,1
+12,54.93,2 Tahun,Tidak Ada,1.0,Kartu Kredit,Ya,Tidak,0
+70,94.06,Bulanan,Tidak Ada,1.0,Transfer Bank,Ya,Tidak,0
+11,172.52,2 Tahun,Fiber,0.0,Transfer Bank,Tidak,Tidak,0
+7,126.88,Bulanan,DSL,0.0,Debit Otomatis,Ya,Tidak,1
+68,106.6,Bulanan,Tidak Ada,4.0,Debit Otomatis,Ya,Tidak,0
+40,61.68,Bulanan,Tidak Ada,1.0,Transfer Bank,Ya,Ya,0
+32,47.66,Bulanan,Tidak Ada,2.0,E-Wallet,Ya,Tidak,0
+54,116.42,Bulanan,DSL,1.0,E-Wallet,Ya,Tidak,0
+28,144.78,Bulanan,Fiber,1.0,Transfer Bank,Ya,Tidak,0
+10,97.37,Bulanan,Tidak Di Ketahui,0.0,Kartu Kredit,Tidak,Ya,0
+53,80.75,1 Tahun,DSL,3.0,E-Wallet,Ya,Tidak,0
+13,103.76,Bulanan,DSL,4.0,Debit Otomatis,Tidak,Tidak,1
+40,130.66,1 Tahun,Fiber,4.0,Debit Otomatis,Tidak,Ya,1
+69,79.89,2 Tahun,DSL,2.0,Transfer Bank,Ya,Tidak,0
+68,154.1,Bulanan,Fiber,0.0,Transfer Bank,Tidak,Tidak,0
+26,91.97,Bulanan,DSL,3.0,Kartu Kredit,Tidak,Tidak,1
+57,102.59,2 Tahun,Fiber,2.0,Transfer Bank,Tidak,Ya,0
+45,62.98,2 Tahun,DSL,3.0,E-Wallet,Ya,Tidak,0
+35,69.76,Bulanan,DSL,3.0,Transfer Bank,Ya,Ya,0
+11,125.57,2 Tahun,Fiber,2.0,Transfer Bank,Ya,Tidak,1
+28,104.12,Bulanan,DSL,3.0,Transfer Bank,Tidak,Ya,0
+47,149.82,Bulanan,Fiber,1.0,Kartu Kredit,Tidak,Tidak,1
+72,68.44,1 Tahun,Tidak Ada,1.0,Debit Otomatis,Tidak,Ya,0
+1,111.56,Bulanan,DSL,3.0,Transfer Bank,Tidak,Tidak,1
+52,168.58,1 Tahun,Fiber,1.0,Debit Otomatis,Tidak,Ya,0
+61,158.38,Bulanan,Tidak Di Ketahui,1.0,Kartu Kredit,Tidak,Ya,0
+69,149.61,1 Tahun,Fiber,3.0,Transfer Bank,Ya,Ya,1
+31,169.19,Bulanan,Fiber,1.0,Kartu Kredit,Tidak,Ya,1
+9,65.23,Bulanan,Tidak Ada,1.0,E-Wallet,Ya,Ya,1
+20,103.27,Bulanan,DSL,2.0,Transfer Bank,Ya,Tidak,1
+62,172.96,Bulanan,Fiber,0.0,Tidak Di Ketahui,Ya,Tidak,0
+64,43.39,1 Tahun,DSL,1.0,Debit Otomatis,Tidak,Ya,0
+46,138.61,Bulanan,Fiber,1.0,E-Wallet,Ya,Tidak,1
+9,94.05,Bulanan,DSL,1.0,Kartu Kredit,Ya,Tidak,0
+9,170.36,Bulanan,Fiber,0.0,Debit Otomatis,Ya,Tidak,1
+35,129.57,Bulanan,DSL,3.0,Debit Otomatis,Ya,Tidak,1
+43,25.0,2 Tahun,Tidak Ada,1.0,Kartu Kredit,Ya,Ya,0
+3,176.05,Bulanan,Fiber,2.0,Tidak Di Ketahui,Tidak,Tidak,1
+50,69.23,2 Tahun,DSL,1.0,Transfer Bank,Tidak,Tidak,0
+40,25.0,Bulanan,Tidak Ada,1.0,Tidak Di Ketahui,Ya,Tidak,0
+1,139.85,1 Tahun,Fiber,3.0,E-Wallet,Ya,Tidak,0
+7,138.0,Bulanan,Fiber,2.0,Transfer Bank,Ya,Tidak,0
+33,60.71,Bulanan,DSL,0.0,Debit Otomatis,Ya,Tidak,0
+53,159.3,2 Tahun,Fiber,1.0,Tidak Di Ketahui,Ya,Ya,0
+60,159.95,2 Tahun,Fiber,0.0,Tidak Di Ketahui,Tidak,Tidak,0
+32,168.19,2 Tahun,Fiber,0.0,Kartu Kredit,Tidak,Tidak,0
+22,85.46,Bulanan,DSL,0.0,Transfer Bank,Ya,Ya,0
+70,144.13,Bulanan,Fiber,2.0,E-Wallet,Ya,Ya,1
+34,144.33,1 Tahun,Fiber,1.0,Transfer Bank,Ya,Tidak,1
+23,132.14,Bulanan,DSL,1.0,Kartu Kredit,Ya,Tidak,0
+32,32.65,1 Tahun,DSL,3.0,Tidak Di Ketahui,Tidak,Ya,0
